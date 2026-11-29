@@ -49,3 +49,9 @@ data/.daily_prep_state.json
 # prep-guard rescue snapshots for un-shipped specimens (recovery artifacts, not site data)
 data/unshipped-*.json
 data/unshipped-*.prompt.txt
+
+# art redraw working files (see docs/ART_REDRAW.md)
+art/refs/
+art/staging/
+art/review/
+art/usage.jsonl
