@@ -14,8 +14,9 @@ export const maxDuration = 120;
 // fails. Remove the Gemini key in Vercel to switch it off entirely.
 
 const OPENAI_API_KEY = (process.env.OPENAI_API_KEY || "").trim();
-const TRANSPARENT_BREEDS = process.env.LAB_TRANSPARENT_BREEDS === "1";
+const TRANSPARENT_BREEDS = process.env.LAB_TRANSPARENT_BREEDS !== "0";
 const TRANSPARENT_MODEL = process.env.LAB_TRANSPARENT_IMAGE_MODEL?.trim() || "gpt-image-2.6-flare";
+const TRANSPARENT_PIPELINE = "transparent-gouache-v1";
 
 // Candidate OpenAI image models, tried in order. Set OPENAI_IMAGE_MODEL to pin
 // a specific id (it's tried first). Flare is the fast everyday model.
@@ -201,6 +202,14 @@ function configuredProviders(): Provider[] {
   return providers;
 }
 
+export function GET() {
+  const ready = TRANSPARENT_BREEDS ? Boolean(OPENAI_API_KEY) : configuredProviders().length > 0;
+  return NextResponse.json(
+    { pipeline: TRANSPARENT_BREEDS ? TRANSPARENT_PIPELINE : "legacy", ready },
+    { status: ready ? 200 : 503, headers: { "Cache-Control": "no-store" } },
+  );
+}
+
 export async function POST(req: Request) {
   const providers = configuredProviders();
   if (TRANSPARENT_BREEDS ? !OPENAI_API_KEY : providers.length === 0) {
@@ -248,7 +257,10 @@ export async function POST(req: Request) {
         return image;
       });
       const png = await prepareBreedPng(Buffer.from(base64, "base64"));
-      return NextResponse.json({ image: `data:image/png;base64,${png.toString("base64")}`, name, parents });
+      return NextResponse.json(
+        { image: `data:image/png;base64,${png.toString("base64")}`, name, parents },
+        { headers: { "X-Bug-Explorer-Breed-Pipeline": TRANSPARENT_PIPELINE } },
+      );
     } catch (error) {
       const detail = error instanceof Error ? error.message : "Unknown image error";
       console.error("Transparent breed failed:", detail);
