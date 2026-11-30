@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import gsap from "gsap";
 import * as THREE from "three";
 import { prefersReducedMotion, setBugOrigin } from "@/lib/transition";
+import { imageHref } from "@/lib/bug-image";
 import type { Rarity } from "@/lib/types";
 import type { RangeKind } from "@/lib/geo";
 
@@ -70,7 +71,7 @@ function usePinTextures(slugs: string[]): Record<string, THREE.Texture> | null {
         done();
       };
       img.onerror = done;
-      img.src = `/bugs/${slug}.png`;
+      img.src = imageHref(slug);
     }
     return () => {
       alive = false;
@@ -443,7 +444,7 @@ function BugPill({
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={`/bugs/${pin.slug}.png`}
+        src={imageHref(pin.slug)}
         alt={pin.commonName}
         draggable={false}
         className="h-10 w-10 shrink-0 rounded-full object-cover"

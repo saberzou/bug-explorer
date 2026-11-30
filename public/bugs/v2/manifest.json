@@ -1,0 +1,917 @@
+{
+  "version": "gouache-v2-1",
+  "bugs": {
+    "achrioptera-manga": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 40158,
+      "sha": "54160f32b3d8aaa8f1fc6127e0044d16c2dce830822fde6b847fd32e75b7defd"
+    },
+    "acorn-weevil": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 49338,
+      "sha": "f0312b142d4adc6ee6c7b21cb40bafd1ba4709dfc644e85b8fd726034e52616b"
+    },
+    "antlion": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 47220,
+      "sha": "ee8501594e2d4c1009500fe87a6732fbe48a7ef6d2f809ac120bd2c21bd5b52a"
+    },
+    "apollo-butterfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 56262,
+      "sha": "6a2bf0cceba3f17d4f2bd9ed641fed92e4212ed624e90fe372eacd6eb545a3f4"
+    },
+    "asian-giant-hornet": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 57788,
+      "sha": "bca44ada03179c428b0fb98d88edc661c20d7f1d8c726d4864bd329052bf39b5"
+    },
+    "atlas-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 60042,
+      "sha": "0c81c13d4f68d1794b4cdb92ea285521dadb2d250c3ea6a5d2dc8949d981c8c9"
+    },
+    "barrel-amphipod": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 65358,
+      "sha": "edcaa174dfb8bd6c23fa7172b9843538b8d64cdff15faea7102f38085f6230d8"
+    },
+    "bee-fly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 57022,
+      "sha": "fd668e333264321b744d3d27ad6846650669118dd98f0286b86ab68c18e5388b"
+    },
+    "blue-morpho": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 52420,
+      "sha": "0469ee025fa1edc19259a3ba8636ec2d43bad7a7e0c40cc4f884182fe2a59c41"
+    },
+    "bolas-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 56172,
+      "sha": "27a8f6b626baff49776d3eb352042f04a28c3b0b1f9d9b61d777dd8c93831405"
+    },
+    "bombardier-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 44250,
+      "sha": "f876bdfb6f419b4c9e2611a579006ccccacfa34fc833fcfdfef6bfade96c2c06"
+    },
+    "brazilian-treehopper": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 50610,
+      "sha": "5fee5387a5be713e249effb1934d08e660533f43815fff898815d3cf70560b6d"
+    },
+    "broad-bodied-chaser": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 57302,
+      "sha": "20be04a930646b1139e31c4759d396fabdc0db96bbf011812b6b3aad316c27a1"
+    },
+    "bullet-ant": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 47554,
+      "sha": "21cc2f57cf878b2c9d7f8e17c900bc90214c40acd90c927c39664a4a4a8f9864"
+    },
+    "cecropia-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 55462,
+      "sha": "d6912bd2b9764d02d12a3adc36da46cb27426ff291a7bda69281b0c0c29f1c8b"
+    },
+    "cinnabar-flat-bark-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 42870,
+      "sha": "a55c5a445b349c9f10fcbcfee86014f688807ddbb603106f5903c80ef007f941"
+    },
+    "comet-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54662,
+      "sha": "60d72f634e21b448346dabf7c8673cb5207361a45ea474e30bbc2357b3b81567"
+    },
+    "common-earwig": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 46168,
+      "sha": "ad543a2a2655278057f2325df82b834f4963f45334ccac8e0f966eccc8e346f3"
+    },
+    "common-eastern-firefly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 39504,
+      "sha": "110b6d2661a1684bab55ad594900ee567a259e4d9bb3bac5ce66e548d1c557af"
+    },
+    "common-glow-worm": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 36178,
+      "sha": "7b334d74f067a6f888961a6a55faf95ad6e81bde300e39c39a859fefad037ad2"
+    },
+    "common-scorpionfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 51002,
+      "sha": "e9e8386c2e37f834b025528c4568290119b1b074ba54e349eb5a42f485b545ca"
+    },
+    "corpse-carrying-assassin-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54912,
+      "sha": "024afb8f831c6f0ec1397dd23963a30df35527de3c55ba33891959604fefa5f6"
+    },
+    "cuckoo-wasp": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 46068,
+      "sha": "9bab21a8cac8fe743e1649019e8816478f0e9221ac4b3d832fb711785ffe9eea"
+    },
+    "dead-leaf-mantis": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 49090,
+      "sha": "416e571c486f10aa1bbd8819cc185b927f7ea565dff11486f7cecbd3610bdb20"
+    },
+    "deaths-head-hawkmoth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 52002,
+      "sha": "4843b15df325ccea268ceba8a4c5d675319bc3f780359ad84aaf76d4573b2557"
+    },
+    "devils-coach-horse": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 34432,
+      "sha": "fe05f55e576c85a38295d9b5642bf07377cc6276046196c484ffa6fa4d710359"
+    },
+    "devils-flower-mantis": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 63958,
+      "sha": "e414e3a30aa5282da07fdd36fe1f08effcfeb9da0a9d93c20054910b4807e064"
+    },
+    "diabolical-ironclad-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 49766,
+      "sha": "f7cb165a08bd9775dbdc059f13809704b69d42f355c18a1f99e94d753c576a80"
+    },
+    "diving-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54432,
+      "sha": "23a106f2cbf7185462f6f3f5241562221a7b26cb87f1b5c1a0abc619cdaa0c9e"
+    },
+    "diving-bell-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 48818,
+      "sha": "d07dd4a44f19a2f4b0cba6fa4b236c5da85c6c4c8d4c568584062d8f30d11586"
+    },
+    "eastern-dobsonfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 42760,
+      "sha": "cfd8ba6b39a43c8d2c70f9e793249323273ef6cddf56653adccc9fe9e31422b4"
+    },
+    "eastern-eyed-click-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 33864,
+      "sha": "5ce77dd2e2bf57203c36163e002be4d5b68fccb8fd4ead2673f6515f0e6263cd"
+    },
+    "eastern-tiger-swallowtail": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 53646,
+      "sha": "4144596aea690c1c9a5beda1ac146c2799bf3d2f6cd8612430225798220ade73"
+    },
+    "elegant-grasshopper": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 50112,
+      "sha": "3c5422b972d3f2e1f45eb1ab0405663d8a8259d07b5e28ad0db052703b96e967"
+    },
+    "elephant-hawkmoth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 51408,
+      "sha": "064f3796cf12a437d056fca2190d3973dd1b6e3e4772944219f91aa974511144"
+    },
+    "european-hornet": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54784,
+      "sha": "5e8f8ad91e6a93bc9ecde8e3c43169526a28a10be98cd3087448ba3d114cb5a8"
+    },
+    "european-mantis": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 47656,
+      "sha": "a54676a99d647865f1f6edddd4e0e1e3d531e0b16b6ce38e588457e385899491"
+    },
+    "european-rhinoceros-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 43638,
+      "sha": "2da2bc9512afd211424a8adac1a22a00c0b1c88f2cbede07f99d97de13b535a8"
+    },
+    "european-stag-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 46560,
+      "sha": "0f4a87ff9affe000c5a302b61674d046c4ec5739547a2f15a71ad87542d442dc"
+    },
+    "exploding-ant": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 43002,
+      "sha": "5864993ca542b3bad85d83495353e3bd836a00438e69aefa163bb02b67d683f2"
+    },
+    "fairyfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 37570,
+      "sha": "cc44f6d666d2aa203d44dbab18ae4b17f312f851271b9d58bb86c59928e57b97"
+    },
+    "feather-horned-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 62184,
+      "sha": "35102eb8cee614b7b5bc77469faf73b769cb38bc95a2f95950d198122cdcca92"
+    },
+    "feather-legged-assassin-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 39376,
+      "sha": "a1cb159455049203465e3b8fe754b3dd53344ac72088d707f202883929b304f9"
+    },
+    "fiddler-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 69536,
+      "sha": "6a7babcdb3852e758b389652d809876cc79ee59b5d94416691cd305f80d5f1d1"
+    },
+    "flag-footed-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 41392,
+      "sha": "71d1b499f5475303b0bb89a9b080482659a475113bdff35658dca28c990949a5"
+    },
+    "flannel-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 41890,
+      "sha": "0f0ae6f10b15df7fc07a794ef53b49477a109bc8e1da91745c37727586a6db3e"
+    },
+    "forked-fungus-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 58846,
+      "sha": "5c0b2a17f1a46404eb938cdd38d6a9b61fddd094af1b82e97fc221b21cf5a58f"
+    },
+    "frog-legged-leaf-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 48284,
+      "sha": "cee45a4b89a021313c3046e485334e1b723e1555835a9c1f453f590a2f33f13e"
+    },
+    "giant-burrowing-cockroach": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 45800,
+      "sha": "0dce9d15e7929a2247a1a64f8277cc3401732b74197c7fedfadd8e9234a61214"
+    },
+    "giant-chinese-dobsonfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 82074,
+      "sha": "1326b9aace72e7f0c84dbf5a4217cb6a2abcc53cd8e9a9a3957333dab2ec6d7e"
+    },
+    "giant-leaf-insect": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 53814,
+      "sha": "19151a3831a702c5e9d06f69c9accf93545097b26622c6fe5cb52d92cb2ff926"
+    },
+    "giant-prickly-stick-insect": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 58874,
+      "sha": "c3e49c0872b6e3d0ff9ac0be7285bbb4bbdc2e2a640c8c087a23e4c40805c3a5"
+    },
+    "giant-silkworm-moth-caterpillar": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 56888,
+      "sha": "83ecdda386f212258495c002194b9589b306f17a97912a470815a43a197ef432"
+    },
+    "giant-vinegaroon": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 48428,
+      "sha": "4c3afc604684fb75eb816bebd7e549164932c1d11fdd78d3dd55e6b1bf33e8dd"
+    },
+    "giant-water-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 49278,
+      "sha": "390be990d0694d84d6c347a2affd761abcea6eb1877a201390a1164213bb475d"
+    },
+    "giraffe-weevil": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 27968,
+      "sha": "1aeb0f6c8912eaf08f355839784dd17bf6a371a9efbccafb6c6b3865e60a6900"
+    },
+    "glasswing-butterfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 64452,
+      "sha": "077b0d9ebdaf23294c9fd6a364cba954a8d547725c5e957079e129417063d58e"
+    },
+    "golden-egg-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 60774,
+      "sha": "7bc810d625ea65f6401434499e4ef7b9dceb3433b08b9faffe358bc0d8e75050"
+    },
+    "golden-tortoise-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 51034,
+      "sha": "5226c50bca4860a4cd7cf0ea058163d5d1fd7ac494b355da2cfd6d6e5c3dbdf6"
+    },
+    "goliath-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 53988,
+      "sha": "de8cde0781d5dd961288344d17d41f5cc45a462d91f8c3b2e482d10218f80532"
+    },
+    "goliath-birdwing": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 52596,
+      "sha": "215a4b0d9869ec20396e081ad8bee158908d2b586733412eaa83490ba3557274"
+    },
+    "green-dragontail": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 49452,
+      "sha": "782e57fa365cc862c3a31b76ff7b8a7a7988e209708e439795fa88a9987f2257"
+    },
+    "green-tiger-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 49866,
+      "sha": "f1708f71c84542c537a0cb00e3caadf5f1d07283505cd55072868164f47dd6a6"
+    },
+    "happy-face-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 45158,
+      "sha": "f29a62c5a8b39b119b3db25bc3d98db98e9830527ca6e8821061132888cff40d"
+    },
+    "harlequin-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 62838,
+      "sha": "7ded6f83e7c600436d6ed3876d91f25157635fea4b8e88545963c5e6f1e1999a"
+    },
+    "helicopter-damselfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 68732,
+      "sha": "c4f2636ff640c5b1f860509139269341055003f1e824a6f5452793a6eab08eab"
+    },
+    "helmeted-treehopper": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 46560,
+      "sha": "0bf11c795d9377d4f7aec7c98573ac92b8da88f8ac0999564c3d0a885db8f7c5"
+    },
+    "hercules-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 39100,
+      "sha": "200dbeb048d3099def78b5f0c00b71905667e18835ff9a0bd7c50920485632cb"
+    },
+    "hickory-horned-devil": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 40518,
+      "sha": "e02cb16500ec3948151761748754354a6ee7fe7189784108d16b95f2d7da554a"
+    },
+    "hieroglyphic-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 38402,
+      "sha": "27aae113950744ae44558156da1abb25c046b9ec303057c812342cbe39f16d9e"
+    },
+    "honey-bee": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 51026,
+      "sha": "ca44f3b4a0fe1781e0d76c6b019203fa4691123846902ad29ae31bd3101657d0"
+    },
+    "honeypot-ant": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 46412,
+      "sha": "785e9ea07c6aa9b4134319823ba1808c2b99b9499f01af14585987e95e2813a9"
+    },
+    "horsehead-grasshopper": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 61876,
+      "sha": "b6b0f6babd471509b2c988b8a0cdd42c4820337ee522c092cb18ea1961d11d74"
+    },
+    "hummingbird-clearwing": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 80556,
+      "sha": "c6cfae18dcae6e3fe0f0c042e10937dafbec42ca090702e80d38d9a1c1ee8f19"
+    },
+    "hummingbird-hawkmoth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 48030,
+      "sha": "0f9e69bac364cc1b9e19c715b43cb9b2b906a6ab55e2136fcc943a21c978e00f"
+    },
+    "iberian-spoonwing": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 55032,
+      "sha": "758c8a513e7a404ef7dc937594fa6a3383e88ef63aba3f368ca63094c90d0c9d"
+    },
+    "io-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 52378,
+      "sha": "19e7c15989f6b84017e1bed4b788923999bf4cab9e85cdf18b299c0543d898c1"
+    },
+    "jewel-caterpillar": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 39366,
+      "sha": "b0783a6184c347727bf1564674141fa81ff0b3b6195d96d53330b092c40fb8c3"
+    },
+    "jewel-wasp": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 43006,
+      "sha": "66d0011cf3feaddc29e08b0ceee8e065f9664bc974c3c6ab1bc932fda65892eb"
+    },
+    "jungle-nymph": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 55078,
+      "sha": "cf636720c4c9d3082de981767ab97d498cfd07eb00278108b60c7ce5a23b878c"
+    },
+    "lantern-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 52966,
+      "sha": "3bfb70ee90c4a8a0cab7dfd62d957e310930a13659b3d9adedb19d96bc4c5c82"
+    },
+    "leafcutter-ant": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 37294,
+      "sha": "7ae9a79ba98308ff186f48bd9c4d9f67fa3ce04dafd27a9f18135a8cbf9cb4ab"
+    },
+    "lobster-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 52578,
+      "sha": "a76f94842969ffe3f8ce88131c8248edc7df75740a922fef48ef7cf3cbd0ce53"
+    },
+    "long-horned-orb-weaver": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 42694,
+      "sha": "b2ab7a3d24c2057b2938d57ccbf0c267a58e55dec67c11a788e754b368fd5aa0"
+    },
+    "lubber-grasshopper": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 56896,
+      "sha": "e5df22506b78eef261810f127887666ef951b6b43ae2a8d96b2610c84f146c46"
+    },
+    "luna-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 47728,
+      "sha": "3c964ff150f1265e4c7ca49b986f6c44b32f9cbc9de1adbee4182fa9786441e7"
+    },
+    "madagascan-flatid-leaf-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 41908,
+      "sha": "95ff39bc5d79de90a5771164e5380c50ff9ef00619ac996f972529b387492251"
+    },
+    "madagascar-hissing-cockroach": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 48918,
+      "sha": "7edbb6acb6a5fa81d9c0bc402f35e3f898b13a5e549c70128016d6197ca57203"
+    },
+    "man-faced-stink-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 44334,
+      "sha": "2586844b3ca0accba6bd6f572602ec8e5df9f78df9ee6604007ad449daacc60f"
+    },
+    "mantis-lacewing": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 52968,
+      "sha": "dee9342d2a2ce39aac306c860b2640924e9164b7b038eddbbb24f2a4b04ce22b"
+    },
+    "masked-hunter": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 36862,
+      "sha": "1f7fd5199710b9af0fcd13cbba1ae1283e426ad9b770ec1315c06bca566f077b"
+    },
+    "mayfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 72780,
+      "sha": "a3481d7a70d6cc8fa18fd8fb9aa52d629fa70cf1f412140c314565ce13f42159"
+    },
+    "meadow-froghopper": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 32842,
+      "sha": "90a432451611ed2ff1364f9a08c4cb71ebd871c6677348187959b1de825e5bc3"
+    },
+    "mirror-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 46220,
+      "sha": "ccd7951961a2bcdae7ba00b7f3804792d102aa5ce9b22d7fd8d78beaa181b7f3"
+    },
+    "mole-cricket": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 38990,
+      "sha": "2ca1499e3c3a16e8e9b13a05a649d1e3f7223190941d9c847734a645c432ba9a"
+    },
+    "monarch-butterfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 65848,
+      "sha": "0d12da3503382c656d49784afc49b4a940058a55c6fb66449067e19d78b5e5be"
+    },
+    "monkey-slug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 82984,
+      "sha": "d0a114afb48520bbec529153b5319008d94d6b886ba0d735e4b95f8678768f27"
+    },
+    "moscardon-bumblebee": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 59160,
+      "sha": "3d3db2d6cfc1f75f03a2647b3d08adff1b24f4c75eae430abcb6012b1abd4531"
+    },
+    "new-guinea-spiny-stick-insect": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 56542,
+      "sha": "061f08b585906720ebd7f3a84a477a7a63dcb7e96c897c3e315530bddd78b270"
+    },
+    "new-zealand-glowworm": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 16200,
+      "sha": "f18efdf03d4050ad69a9ddff2b52fd13ca1b623426f423c3575a4f6514dad97e"
+    },
+    "ogre-faced-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54362,
+      "sha": "02a6fcdc124afecb30df909d431c387c55f89a111ca585a437e5d7ccf42ea091"
+    },
+    "orchid-bee": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 51648,
+      "sha": "291dac482d5132f75b271dc7fa86289acdb154aa5ffc3f17dd5fe2ade73d904e"
+    },
+    "orchid-mantis": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 40228,
+      "sha": "8a46103eff05b6589a10bf7d49f3de4204bdddc1876b3a277741a8479b6d9beb"
+    },
+    "panda-ant": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 43810,
+      "sha": "1f0ae64c8abfe38d9ce6ba5f0c0b47195ea9a2ac6939f29b7bf04e380b7ca60b"
+    },
+    "peacock-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 114616,
+      "sha": "9a79c6648a13e2d2f5092b9f9c27c51c2cd1fb2b7e86a4ab640da13ebe3ce4f8"
+    },
+    "peanut-headed-lanternfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 66000,
+      "sha": "a595d57ebca18463c94df209c50d2f5171bcae49a4754bb4b727e71f9fc6efbb"
+    },
+    "pelican-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 45992,
+      "sha": "e3db18fd20a72f28f63cf200f121bb3fbbbd0c2847ee2d30e5a51c7a6804921c"
+    },
+    "periodical-cicada": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 48738,
+      "sha": "02e95ac20b691238a4b9d374777614a59c7413c3bcbb8caa7c468c537065e79a"
+    },
+    "peruvian-fire-stick": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 40088,
+      "sha": "734b93b71ec9b797c9e6456ee388753e5b839c959ca938b9a7338650965beed8"
+    },
+    "philippine-leaf-insect": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54950,
+      "sha": "6617a6ce99da5e77a57020cc6e644aa79856fe6efdbbaadf84895c2e734340a5"
+    },
+    "picasso-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 42310,
+      "sha": "fda544e9da59c5ebafd841457d21e2ce3623275f14b6b0fd756afc12830d8591"
+    },
+    "picture-winged-fly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 53714,
+      "sha": "f8d8b4a3fe278ae8a3d3fc6f332ee41e9126e8cb05c6843264dc70395d5769dd"
+    },
+    "puss-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54436,
+      "sha": "4c8b93a7fdc107f6e400b5e6325ea405fa5514a1682fc72bb28f6bf8ced8c799"
+    },
+    "queen-alexandras-birdwing": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 40332,
+      "sha": "190568a81139953e898fb4cd893367c5d960b80757816216d270dac004b16260"
+    },
+    "rainbow-scarab": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 44424,
+      "sha": "8a14a776d02ac5813c3ba4c002de2ba88cec3d3a16d36729a5f67cb87dbe243c"
+    },
+    "rosalia-longicorn": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54478,
+      "sha": "0cf929eb40ecf59971707954dcd2236c0e3fad83973066f7b044a39958bb8358"
+    },
+    "rosy-maple-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 45460,
+      "sha": "745461eeede969d2c501944869c3d031be894f3b22d41ce0a78980c94472c6a9"
+    },
+    "sabre-wasp": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 38266,
+      "sha": "c347b0b7af560cc8f9b63dbb8cd7d835a32b7f7a7d8e7a8204e4ee0f60374d4f"
+    },
+    "saddleback-caterpillar": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 51144,
+      "sha": "9c41c5bb47bf9c883d717e526e326ac893d7b04f6b8164feb010bc9e895a6adf"
+    },
+    "schoenherrs-blue-weevil": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 40604,
+      "sha": "0c7b73b66781d8c54df42a21b0bb274276e06ce462c26f4fc5b427dd391b97e4"
+    },
+    "scorpion-tailed-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 36912,
+      "sha": "1f0ef9742697e791c0724b25cd4994c28af5eb71c50c4076d1dbd8759d2c38ae"
+    },
+    "seven-spot-ladybug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 42520,
+      "sha": "e17fe8e772394fad011b81478fc07e12b7a8b9fee266c61c18f9cfb7689f382d"
+    },
+    "sorting-hat-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 32448,
+      "sha": "055b9d7cfc3a500fd4ca347f46e9896e1101210cde139f99d1a17724c0229ef8"
+    },
+    "spiny-devil-katydid": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 60820,
+      "sha": "b8cb12c9336279b97b74692071074459892aaacfc322762b671881046721783a"
+    },
+    "spiny-flower-mantis": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 55776,
+      "sha": "f80250786bd5760cb3d65bf935ead2a123caf3082857c38cee2d3412242b8091"
+    },
+    "spinybacked-orbweaver": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 46836,
+      "sha": "f97d295e24d2a5493b897100946092fa38a46e8e738e4470ae5c2cf6c180e264"
+    },
+    "spotted-lanternfly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 41292,
+      "sha": "fa8e5175fb1aabbd4b1ec2e3bbae75f6b5bce7a9f6441ffec73d35e5574c564d"
+    },
+    "springtail": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 35300,
+      "sha": "4fa348a22856867fc69cb42ff2ba05367b380f4174c565420128ff2fbcbe24f1"
+    },
+    "stalk-eyed-fly": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 32984,
+      "sha": "aacbf8f7e5d92364792b17da056eedb31d4de0915927a8086771f680c786ab96"
+    },
+    "sunset-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 49440,
+      "sha": "9e6e550bb57d789b028ca66da7914769f908ae25163a69d165bae3cb5d1fa345"
+    },
+    "sylphina-angel": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 66550,
+      "sha": "2d77cb9b5a6fa875e87ed807224871b7bff8d87be5d07704963439db0dbca76b"
+    },
+    "tanzanian-tailless-whip-scorpion": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 61082,
+      "sha": "ded63ca541057032dc973707d10d06cea34f4b46c9ad26e5cefe752c7dc1a359"
+    },
+    "termite-queen": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 39492,
+      "sha": "f61a65a424d424b78d0bb9bb8fb990e79287951e1f59f0c40a52c793de0f704e"
+    },
+    "thai-jewel-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 41694,
+      "sha": "bd60d29872b69ad1901c4db1c89e802aebb1d0c1870398be2e56e76ad024b9ab"
+    },
+    "thistledown-velvet-ant": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 45524,
+      "sha": "0d0aaef6fad331e29f0620482065e3a39de7ba0444976a3fab0001a707ef9a7f"
+    },
+    "thorn-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 40446,
+      "sha": "2ff8cb7148f2e7f26ab107d9e0a7d298ac2a91f62aa0be4142ce660d26bc5ac2"
+    },
+    "titan-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 51622,
+      "sha": "9754137c3f38a260e6d36296f643d4659fb096b2bb44d305ccf41c2e7c479886"
+    },
+    "trilobite-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 34830,
+      "sha": "af281a2628b9ec06418caa957c5e0a5eb81be8a5255eb87d049fbabee765ede7"
+    },
+    "twisted-wing-parasite": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 32618,
+      "sha": "9474252b89c27930bbbed2510e9922835eead4d731c2f63f5b6ba5d4e00ef5e8"
+    },
+    "two-striped-walkingstick": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 38028,
+      "sha": "2d79a89dcf3a51a0ba8062f6d41627b54bc6cde4f8beefd5d15c91a0806f70fa"
+    },
+    "vampire-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 36182,
+      "sha": "8bad4c0d3ffeb7610b4d162bd78dff83680067ff4d24ce2755c9dab746648839"
+    },
+    "velvet-ant": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 46026,
+      "sha": "4de15669a3441fdb7a23b49e86fa8e59e1f615c349b69d0b15a9311e4de9b287"
+    },
+    "velvet-worm": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 28448,
+      "sha": "09eb1bd46bc9c5ae752d0fe79e60e38a53f1ea4eb2383ddd5243e1addbfcabfe"
+    },
+    "violin-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 43056,
+      "sha": "5e1e08dc3e1f3fab0103a7d554732c777c5daca27580e30fcebf637f058f8aa7"
+    },
+    "wallaces-giant-bee": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 75870,
+      "sha": "fc4ce5f7ee1e02a1579dd0b82c6107aad81b7c5f7af536fef23e97a33bb47f8d"
+    },
+    "water-scorpion": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 37448,
+      "sha": "8a2b7b1ea61c630ff72f94733b72f5001a99bd1f65a725342201f5966cf33ef0"
+    },
+    "water-strider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 33014,
+      "sha": "951f4185d5c3e20587287a1d1aa2603432374769a3bde78df16b27c2b9f47421"
+    },
+    "wax-tailed-planthopper": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 95352,
+      "sha": "63deb647c963a6411740ec6c8c97575a0df5eaa2cf9bb4f306e4be18125f1f41"
+    },
+    "weaver-ant": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 51842,
+      "sha": "d9e6ef91a066fe6f7b75b9554a7a330af7a31f2f3398a9f954972948c3c4e28c"
+    },
+    "wheel-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 38418,
+      "sha": "da45665f7765ffafbe92e4ea8b5ddf7bb1341f56076b46d27c52d66ceba8724d"
+    },
+    "woolly-apple-aphid": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 50990,
+      "sha": "c954caa694d91cf74b32c788d8e30a511b5dfbcadcb86aeec7ceb05f694ef44b"
+    },
+    "zebra-jumping-spider": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 52462,
+      "sha": "5940157117b8a1d961dba73186424128cb65d761b83a500587eac468bc6e6c1a"
+    }
+  }
+}
