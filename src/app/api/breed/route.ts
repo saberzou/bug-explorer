@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getBug } from "@/lib/bugs";
+import { breedArtRequest, prepareBreedPng } from "@/lib/breed-art";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -13,6 +14,8 @@ export const maxDuration = 120;
 // fails. Remove the Gemini key in Vercel to switch it off entirely.
 
 const OPENAI_API_KEY = (process.env.OPENAI_API_KEY || "").trim();
+const TRANSPARENT_BREEDS = process.env.LAB_TRANSPARENT_BREEDS === "1";
+const TRANSPARENT_MODEL = process.env.LAB_TRANSPARENT_IMAGE_MODEL?.trim() || "gpt-image-2.6-flare";
 
 // Candidate OpenAI image models, tried in order. Set OPENAI_IMAGE_MODEL to pin
 // a specific id (it's tried first). Flare is the fast everyday model.
@@ -200,7 +203,9 @@ function configuredProviders(): Provider[] {
 
 export async function POST(req: Request) {
   const providers = configuredProviders();
-  if (providers.length === 0) return fail("The lab is offline — no AI key configured yet.", 503);
+  if (TRANSPARENT_BREEDS ? !OPENAI_API_KEY : providers.length === 0) {
+    return fail("The lab is offline — no AI key configured yet.", 503);
+  }
 
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "anon";
   if (ipLimited(ip) || globalLimited()) {
@@ -219,6 +224,38 @@ export async function POST(req: Request) {
   }
   const [bugA, bugB] = await Promise.all([getBug(a), getBug(b)]);
   if (!bugA || !bugB) return fail("Unknown species.", 400);
+
+  const name = hybridName(bugA.commonName, bugB.commonName);
+  const parents = [bugA.commonName, bugB.commonName];
+
+  if (TRANSPARENT_BREEDS) {
+    try {
+      const body = await breedArtRequest(bugA, bugB, TRANSPARENT_MODEL);
+      const base64 = await withTimeout(OVERALL_BUDGET_MS, async (signal) => {
+        const response = await fetch("https://api.openai.com/v1/images/edits", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${OPENAI_API_KEY}`,
+          },
+          body: JSON.stringify(body),
+          signal,
+        });
+        if (!response.ok) throw new Error(`Image provider returned HTTP ${response.status}`);
+        const result = await response.json();
+        const image = result?.data?.[0]?.b64_json;
+        if (typeof image !== "string" || !image) throw new Error("Image provider returned no image");
+        return image;
+      });
+      const png = await prepareBreedPng(Buffer.from(base64, "base64"));
+      return NextResponse.json({ image: `data:image/png;base64,${png.toString("base64")}`, name, parents });
+    } catch (error) {
+      const detail = error instanceof Error ? error.message : "Unknown image error";
+      console.error("Transparent breed failed:", detail);
+      // Never return an opaque plate from the transparent pipeline.
+      return fail("The cross fizzled — generation failed.", 502, detail);
+    }
+  }
 
   const prompt =
     `A hand-drawn naturalist scientific illustration of a SINGLE fantastical hybrid insect — ` +
@@ -245,8 +282,8 @@ export async function POST(req: Request) {
         if ("image" in attempt) {
           return NextResponse.json({
             image: `data:${attempt.image.mime};base64,${attempt.image.base64}`,
-            name: hybridName(bugA.commonName, bugB.commonName),
-            parents: [bugA.commonName, bugB.commonName],
+            name,
+            parents,
           });
         }
         details.push(attempt.detail);
