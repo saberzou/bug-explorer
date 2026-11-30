@@ -4,6 +4,7 @@ import { useEffect, useLayoutEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import gsap from "gsap";
 import BugImage from "@/components/BugImage";
+import { imageHref } from "@/lib/bug-image";
 import {
   clearHandoff,
   getBugOrigin,
@@ -144,7 +145,7 @@ export default function BugDetailHero({
         }}
       >
         <BugImage
-          src={`/bugs/${slug}.png`}
+          src={imageHref(slug, 1024)}
           alt={commonName}
           className="h-full w-full object-cover"
           fallbackText="image pending"

@@ -5,6 +5,7 @@ import BugBackLink from "@/components/BugBackLink";
 import BugPhotos from "@/components/BugPhotos";
 import DetailContentFade from "@/components/DetailContentFade";
 import { getBug, loadBugs } from "@/lib/bugs";
+import { imageHref } from "@/lib/bug-image";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title: `${bug.commonName} — Bug Explorer`,
       description: bug.weirdFact,
-      images: [{ url: `/bugs/${bug.slug}.png` }],
+      images: [{ url: imageHref(bug.slug, 1024) }],
     },
   };
 }

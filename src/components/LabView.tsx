@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import ViewToggle from "@/components/ViewToggle";
 import { prefersReducedMotion } from "@/lib/transition";
+import { imageHref } from "@/lib/bug-image";
 import type { Rarity } from "@/lib/types";
 
 export interface LabBug {
@@ -239,7 +240,7 @@ export default function LabView({ bugs }: { bugs: LabBug[] }) {
     velRef.current = 0;
 
     if (ghost && slug) {
-      ghost.style.backgroundImage = `url(/bugs/${slug}.png)`;
+      ghost.style.backgroundImage = `url(${imageHref(slug)})`;
       ghost.style.left = `${startX}px`;
       ghost.style.top = `${startY}px`;
     }
@@ -472,7 +473,7 @@ export default function LabView({ bugs }: { bugs: LabBug[] }) {
                 /* eslint-disable-next-line @next/next/no-img-element */
                 <img
                   ref={swirlRefs[0]}
-                  src={`/bugs/${parents[0]}.png`}
+                  src={imageHref(parents[0])}
                   alt=""
                   className="absolute left-1/2 top-1/2 h-20 w-20 rounded-full object-cover ring-2 ring-amber-200/40"
                   style={{ willChange: "transform, filter" }}
@@ -482,7 +483,7 @@ export default function LabView({ bugs }: { bugs: LabBug[] }) {
                 /* eslint-disable-next-line @next/next/no-img-element */
                 <img
                   ref={swirlRefs[1]}
-                  src={`/bugs/${parents[1]}.png`}
+                  src={imageHref(parents[1])}
                   alt=""
                   className="absolute left-1/2 top-1/2 h-20 w-20 rounded-full object-cover ring-2 ring-amber-200/40"
                   style={{ willChange: "transform, filter" }}
@@ -585,7 +586,7 @@ export default function LabView({ bugs }: { bugs: LabBug[] }) {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={`/bugs/${b.slug}.png`}
+                  src={imageHref(b.slug)}
                   alt={b.commonName}
                   draggable={false}
                   className={`h-full w-full object-cover transition-opacity ${chosen ? "opacity-40" : ""}`}
@@ -681,7 +682,7 @@ function ParentSlot({
           className="group relative h-20 w-20 overflow-hidden rounded-full bg-zinc-900 ring-2 ring-amber-200/40"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`/bugs/${bug.slug}.png`} alt={bug.commonName} className="h-full w-full object-cover" />
+          <img src={imageHref(bug.slug)} alt={bug.commonName} className="h-full w-full object-cover" />
           <span className="absolute inset-0 grid place-items-center bg-black/0 text-lg text-transparent group-hover:bg-black/40 group-hover:text-amber-100">✕</span>
         </button>
       ) : (

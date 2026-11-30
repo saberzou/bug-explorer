@@ -79,7 +79,4 @@ export async function getBug(slug: string): Promise<Bug | null> {
   return bugs.find((b) => b.slug === slug) ?? null;
 }
 
-/** Return the slug + image path that the cron should use for a given bug. */
-export function imageHref(slug: string): string {
-  return `/bugs/${slug}.png`;
-}
+export { imageHref } from "./bug-image";

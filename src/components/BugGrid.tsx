@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import BugImage from "@/components/BugImage";
+import { imageHref } from "@/lib/bug-image";
 import { assignCoords } from "@/lib/hex";
 import { prefersReducedMotion, setBugOrigin, storeHandoff } from "@/lib/transition";
 import type { Bug, Rarity } from "@/lib/types";
@@ -452,7 +453,7 @@ export default function BugGrid({ bugs }: BugGridProps) {
               draggable={false}
             >
               <BugImage
-                src={`/bugs/${bug.slug}.png`}
+                src={imageHref(bug.slug)}
                 alt={bug.commonName}
                 className="h-full w-full object-cover pointer-events-none"
                 fallbackText={bug.commonName}
