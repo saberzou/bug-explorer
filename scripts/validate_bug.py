@@ -7,11 +7,11 @@ specimen. It enforces the two things that keep the collection trustworthy:
 
   1. NO DUPLICATES — the new bug must be a genuinely new species (unique slug,
      common name, and Latin binomial vs. everything already in data/bugs.json).
-  2. IMAGE QUALITY + STAYS IN THE CIRCLE — the thumbnail must be a square,
-     high-resolution PNG, and (for the cream-plate illustration style) the
-     insect — including all legs, antennae, wings, and tails — must sit inside
-     the inscribed circle with margin, so the grid's circular crop never
-     amputates it.
+  2. IMAGE QUALITY + STAYS IN THE CIRCLE — the published artwork
+     (public/bugs/v2/{1024,512,256}/<slug>.webp, transparent background) must
+     be square and high-resolution, and the insect — including all legs,
+     antennae, wings, and tails — must sit inside the inscribed circle with
+     margin, so a circular crop never amputates it.
 
 Exit status is 0 only when every checked specimen passes. Any FAIL → exit 1,
 so the job can gate on `python3 scripts/validate_bug.py && git commit ...`.
@@ -41,7 +41,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BUGS_PATH = ROOT / "data" / "bugs.json"
-THUMBS_DIR = ROOT / "public" / "bugs"
+V2_DIR = ROOT / "public" / "bugs" / "v2"   # published transparent artwork
+V2_TIERS = (1024, 512, 256)
 
 RARITIES = {"common", "uncommon", "rare", "legendary"}
 SIZE_KINDS = {"body", "wingspan"}
@@ -49,18 +50,9 @@ SIZE_KINDS = {"body", "wingspan"}
 # ---- image gate tuning ----------------------------------------------------
 MIN_DIM = 1024            # thumbnails must be at least this on each side
 ANALYZE = 256             # downscale to this for pixel analysis (speed)
-BG_DIST_THRESH = 40       # RGB distance from background to count a pixel as "subject"
+ALPHA_SUBJECT = 32        # alpha above this counts as "subject" (transparent art)
 SAFE_RADIUS_FRAC = 0.94   # subject must stay within this fraction of the circle radius
 EDGE_SUBJECT_TOL = 0.004  # fraction of pixels allowed beyond the safe radius (noise)
-PLATE_CORNER_STDDEV_MAX = 16.0  # corners at most this noisy => "cream plate" layout
-PLATE_MIN_LUMA = 150            # ...and at least this bright => plate (vs. photo)
-# Vignette / drawn-circular-border guard: on a flat cream plate the four corners
-# (the most "outside the inscribed circle" regions) are as bright as the plate
-# fill sampled at the frame's edge-midpoints. A drawn ring or vignette darkens
-# the corners while leaving low corner *noise*, so it slips past the stddev
-# check above. If the corners are meaningfully darker than the edge-midpoint
-# plate, treat it as a vignette/border artifact and fail.
-VIGNETTE_CORNER_DARKEN_MAX = 14.0  # max (edge-mid luma - corner luma) before it's a vignette
 MIN_COVERAGE = 0.04       # below this the generation is effectively blank/failed
 MAX_COVERAGE = 0.85       # above this the subject is bleeding to the edge
 
@@ -225,10 +217,19 @@ def validate_frontier(bug: dict, others: list[dict], rep: Report) -> None:
 # image gate
 # ---------------------------------------------------------------------------
 def validate_image(slug: str, rep: Report) -> None:
-    path = THUMBS_DIR / f"{slug}.png"
-    if not path.exists():
-        rep.err(f"thumbnail missing: public/bugs/{slug}.png")
+    """Check the published transparent artwork (public/bugs/v2/<tier>/<slug>.webp).
+
+    Same contract as the old cream-plate check, adapted to transparent art: the
+    subject is every pixel that isn't (nearly) transparent, and the whole insect
+    must sit inside the inscribed circle with margin, at a sane size.
+    """
+    missing = [t for t in V2_TIERS if not (V2_DIR / str(t) / f"{slug}.webp").exists()]
+    if missing:
+        rep.err("artwork missing: public/bugs/v2/{" + ",".join(map(str, missing))
+                + f"}}/{slug}.webp (publish all three sizes)")
         return
+    if slug not in _manifest_slugs():
+        rep.err(f"artwork not listed in public/bugs/v2/manifest.json: {slug}")
 
     try:
         from PIL import Image
@@ -237,85 +238,48 @@ def validate_image(slug: str, rep: Report) -> None:
                  "Treat as a failure for the daily job.")
         return
 
+    path = V2_DIR / "1024" / f"{slug}.webp"
     with Image.open(path) as im0:
         w, h = im0.size
         if w != h:
             rep.err(f"image not square: {w}x{h}")
         if min(w, h) < MIN_DIM:
             rep.err(f"image too small: {w}x{h} (need >= {MIN_DIM} per side)")
-        im = im0.convert("RGB").resize((ANALYZE, ANALYZE), Image.LANCZOS)
+        if "A" not in im0.getbands() and "transparency" not in im0.info:
+            rep.err("artwork has no transparency: the background must be transparent")
+            return
+        alpha = im0.convert("RGBA").resize((ANALYZE, ANALYZE), Image.LANCZOS).getchannel("A")
 
-    px = im.load()
+    px = alpha.load()
     n = ANALYZE
 
-    # Background estimate from the four corners (the plate's cream fill, or the
-    # photo's corner content). Sample 10x10 blocks.
+    # Corners lie outside the inscribed circle and must be fully clear: no
+    # leftover plate, vignette or drawn ring.
     k = 10
-    corner_pixels = []
-    for (cx, cy) in [(0, 0), (n - k, 0), (0, n - k), (n - k, n - k)]:
-        for y in range(cy, cy + k):
-            for x in range(cx, cx + k):
-                corner_pixels.append(px[x, y])
-    bg = tuple(sum(c[i] for c in corner_pixels) / len(corner_pixels) for i in range(3))
-    # Corner uniformity (max channel stddev) → is this a clean plate?
-    var = [sum((c[i] - bg[i]) ** 2 for c in corner_pixels) / len(corner_pixels) for i in range(3)]
-    corner_stddev = max(math.sqrt(v) for v in var)
-    is_plate = corner_stddev <= PLATE_CORNER_STDDEV_MAX and luma(bg) >= PLATE_MIN_LUMA
-
-    # Edge-midpoint plate sample (top/bottom/left/right of the frame, centered).
-    # These sit outside the inscribed circle like the corners, but a corner
-    # vignette / drawn ring darkens the *corners* more than these mid-edges.
-    edge_pixels = []
-    half = k // 2
-    mid = n // 2
-    for (cx, cy) in [(mid - half, 0), (mid - half, n - k), (0, mid - half), (n - k, mid - half)]:
-        for y in range(cy, cy + k):
-            for x in range(cx, cx + k):
-                edge_pixels.append(px[x, y])
-    edge_bg = tuple(sum(c[i] for c in edge_pixels) / len(edge_pixels) for i in range(3))
-    corner_darken = luma(edge_bg) - luma(bg)  # >0 means corners darker than mid-edges
+    corner = [px[x, y] for (cx, cy) in [(0, 0), (n - k, 0), (0, n - k), (n - k, n - k)]
+              for y in range(cy, cy + k) for x in range(cx, cx + k)]
+    if max(corner) > ALPHA_SUBJECT:
+        rep.err("background isn't transparent in the corners (leftover plate, "
+                "vignette or ring) — cut the insect out cleanly")
 
     center = (n - 1) / 2.0
     radius = n / 2.0
     safe_r = radius * SAFE_RADIUS_FRAC
-
-    subject = 0
-    beyond_safe = 0
+    subject = beyond_safe = 0
     max_r_norm = 0.0
     for y in range(n):
         for x in range(n):
-            if color_dist(px[x, y], bg) <= BG_DIST_THRESH:
+            if px[x, y] <= ALPHA_SUBJECT:
                 continue
             subject += 1
             rr = math.hypot(x - center, y - center) / radius  # 1.0 == circle edge
-            if rr > max_r_norm:
-                max_r_norm = rr
+            max_r_norm = max(max_r_norm, rr)
             if rr * radius > safe_r:
                 beyond_safe += 1
 
     inscribed_area = math.pi * radius * radius
     coverage = subject / inscribed_area if inscribed_area else 0.0
     beyond_frac = beyond_safe / (n * n)
-
-    if not is_plate:
-        rep.warn(
-            "photographic composition (non-uniform corners): circle-safety can't "
-            "be verified — prefer the cream-plate illustration style for new bugs"
-        )
-        if coverage < 0.02:
-            rep.err(f"image looks blank/near-empty (coverage {coverage:.0%})")
-        return
-
-    # Plate-style checks ----------------------------------------------------
-    # Vignette / drawn circular border: corners darker than the plate's mid-edges.
-    if corner_darken > VIGNETTE_CORNER_DARKEN_MAX:
-        rep.err(
-            f"vignette / drawn circular border detected: plate corners are "
-            f"{corner_darken:.0f} luma darker than the frame mid-edges "
-            f"(max {VIGNETTE_CORNER_DARKEN_MAX:.0f}). The background must be a flat "
-            f"even cream to every corner — no ring, no vignette, no darker corners. "
-            f"Re-generate (gemini-2.5-flash-image avoids this bias)."
-        )
 
     if coverage < MIN_COVERAGE:
         rep.err(f"subject too small/empty: fills {coverage:.0%} of the circle "
@@ -334,6 +298,19 @@ def validate_image(slug: str, rep: Report) -> None:
     elif max_r_norm > SAFE_RADIUS_FRAC:
         rep.warn(f"subject reaches {max_r_norm:.2f} of the circle radius — close to "
                  f"the {SAFE_RADIUS_FRAC:.2f} crop margin; consider more padding")
+
+
+_MANIFEST_SLUGS: set[str] | None = None
+
+
+def _manifest_slugs() -> set[str]:
+    global _MANIFEST_SLUGS
+    if _MANIFEST_SLUGS is None:
+        try:
+            _MANIFEST_SLUGS = set(json.loads((V2_DIR / "manifest.json").read_text())["bugs"])
+        except (OSError, ValueError, KeyError):
+            _MANIFEST_SLUGS = set()
+    return _MANIFEST_SLUGS
 
 
 # ---------------------------------------------------------------------------

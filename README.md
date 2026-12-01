@@ -22,14 +22,17 @@ Atticus.**
 
 ### 1. Image
 
-Drop a circular-composition PNG (transparent or cream background) at:
+Publish the transparent gouache artwork (style: `art/STYLE.md`) in three sizes
+and list the slug in `public/bugs/v2/manifest.json`:
 
 ```
-public/bugs/<slug>.png
+public/bugs/v2/1024/<slug>.webp
+public/bugs/v2/512/<slug>.webp
+public/bugs/v2/256/<slug>.webp
 ```
 
-The site converts to WebP at build time via `next/image` — keep PNG as source
-of truth. Recommended size: 1024×1024.
+The whole insect must sit inside the inscribed circle; `scripts/validate_bug.py`
+checks it.
 
 ### 2. Data row
 
@@ -86,6 +89,6 @@ Pushes to `main` auto-deploy via Vercel.
 
 ## Adding a bug manually (for testing)
 
-1. Drop the PNG at `public/bugs/your-slug.png`.
+1. Publish the artwork at `public/bugs/v2/{1024,512,256}/your-slug.webp` and add it to `public/bugs/v2/manifest.json`.
 2. Add an entry to `data/bugs.json`.
 3. Commit and push — Vercel rebuilds and the new circle appears.

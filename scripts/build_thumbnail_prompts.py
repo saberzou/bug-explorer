@@ -131,7 +131,7 @@ def main():
 
     bugs = json.loads(BUGS_PATH.read_text())
     by_slug = {b["slug"]: b for b in bugs}
-    public_bugs_dir = ROOT / "public" / "bugs"
+    public_bugs_dir = ROOT / "public" / "bugs" / "v2" / "1024"
 
     if args.slugs:
         # Explicit regen list: take the given slugs regardless of existing PNG.
@@ -142,7 +142,7 @@ def main():
     else:
         # Default: only bugs that don't have a thumbnail yet (newly added).
         targets = [b for b in bugs
-                   if not (public_bugs_dir / f"{b['slug']}.png").exists()]
+                   if not (public_bugs_dir / f"{b['slug']}.webp").exists()]
 
     if not targets:
         print("Nothing to do — all selected bugs already have thumbnails.")

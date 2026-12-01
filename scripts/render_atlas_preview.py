@@ -218,7 +218,7 @@ def main():
             continue
         d.line((ssx, ssy, sx, sy), fill=(184, 146, 74, 220), width=2)
         size = int(24 + 10 * z)
-        png = ROOT / "public" / "bugs" / f"{b['slug']}.png"
+        png = ROOT / "public" / "bugs" / "v2" / "512" / f"{b['slug']}.webp"
         if png.exists():
             thumb = circle_thumb(png, size)
             img.paste(thumb, (int(sx - size / 2), int(sy - size / 2)), thumb)
@@ -240,7 +240,7 @@ def main():
         pillw = pad + imgd + gap + textw + 14 + info + pad
         y0 = sy - pillh / 2
         rim = RIM.get(b["rarity"])
-        png = ROOT / "public" / "bugs" / f"{b['slug']}.png"
+        png = ROOT / "public" / "bugs" / "v2" / "512" / f"{b['slug']}.webp"
         thumb = circle_thumb(png, imgd) if png.exists() else None
         flip = sx > W * 0.52  # open to the left
 
