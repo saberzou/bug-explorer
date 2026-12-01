@@ -316,7 +316,7 @@ def main() -> int:
         print(f"wrote {PHOTOS_PATH.relative_to(ROOT)} ({len(photos_payload)} slugs)"
               + (f"  [backup: {pbak.name}]" if pbak else ""))
 
-    print("\nnext: drop public/bugs/%s.png, then run "
+    print("\nnext: publish public/bugs/v2/{1024,512,256}/%s.webp (see docs/ART_REDRAW.md), then run "
           "`python3 scripts/validate_bug.py --frontier` before committing." % bug["slug"])
     return 0
 
