@@ -4254,5 +4254,89 @@
       "height": 1616,
       "localPath": "/bugs/photos/cinnabar-flat-bark-beetle/2.jpg"
     }
+  ],
+  "grapevine-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/grapevine-beetle/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Grapevine_beetle_x.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Grapevine_beetle_x.jpg",
+      "credit": "Bruce Marlin",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "caption": "Grapevine Beetle (reference photograph; resized for display)",
+      "fileTitle": "File:Grapevine beetle x.jpg",
+      "width": 800,
+      "height": 600,
+      "localPath": "/bugs/photos/grapevine-beetle/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/grapevine-beetle/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Grapevine_Beetle_%28Pelidnota_punctata%29_on_thumb.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Grapevine_Beetle_(Pelidnota_punctata)_on_thumb.jpg",
+      "credit": "WanderingMogwai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Grapevine Beetle (reference photograph; resized for display)",
+      "fileTitle": "File:Grapevine Beetle (Pelidnota punctata) on thumb.jpg",
+      "width": 1024,
+      "height": 841,
+      "localPath": "/bugs/photos/grapevine-beetle/2.jpg"
+    }
+  ],
+  "eight-spotted-forester": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/eight-spotted-forester/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Eight-spotted_Forester_--_Alypia_octomaculata.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Eight-spotted_Forester_--_Alypia_octomaculata.jpg",
+      "credit": "Ilona Loser",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Eight-spotted Forester (reference photograph; resized for display)",
+      "fileTitle": "File:Eight-spotted Forester -- Alypia octomaculata.jpg",
+      "width": 1280,
+      "height": 1095,
+      "localPath": "/bugs/photos/eight-spotted-forester/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/eight-spotted-forester/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/-_9314_%E2%80%93_Alypia_octomaculata_%E2%80%93_Eight-spotted_Forester_Moth_%2847990267816%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:-_9314_–_Alypia_octomaculata_–_Eight-spotted_Forester_Moth_(47990267816).jpg",
+      "credit": "Andy Reago & Chrissy McClarren",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Eight-spotted Forester (reference photograph; resized for display)",
+      "fileTitle": "File:- 9314 – Alypia octomaculata – Eight-spotted Forester Moth (47990267816).jpg",
+      "width": 1280,
+      "height": 1183,
+      "localPath": "/bugs/photos/eight-spotted-forester/2.jpg"
+    }
+  ],
+  "four-lined-plant-bug": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/four-lined-plant-bug/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Poecilocapsus_lineatus_UGA1246013.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1246013-LGPT.jpg",
+      "credit": "Whitney Cranshaw, Colorado State University, Bugwood.org",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/",
+      "caption": "Four-lined Plant Bug (reference photograph; resized for display)",
+      "fileTitle": "File:1246013-LGPT.jpg",
+      "width": 1280,
+      "height": 853,
+      "localPath": "/bugs/photos/four-lined-plant-bug/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/four-lined-plant-bug/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/366_-_Four-lined_Plant_Bug_-_Poecilocapsus_lineatus%2C_McKinney_Roughs_Nature_Park%2C_Cedar_Creek%2C_Texas.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:366_-_Four-lined_Plant_Bug_-_Poecilocapsus_lineatus,_McKinney_Roughs_Nature_Park,_Cedar_Creek,_Texas.jpg",
+      "credit": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Four-lined Plant Bug (reference photograph; resized for display)",
+      "fileTitle": "File:366 - Four-lined Plant Bug - Poecilocapsus lineatus, McKinney Roughs Nature Park, Cedar Creek, Texas.jpg",
+      "width": 853,
+      "height": 1280,
+      "localPath": "/bugs/photos/four-lined-plant-bug/2.jpg"
+    }
   ]
 }
