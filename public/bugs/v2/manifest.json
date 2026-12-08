@@ -199,6 +199,12 @@
       "bytes": 53646,
       "sha": "4144596aea690c1c9a5beda1ac146c2799bf3d2f6cd8612430225798220ade73"
     },
+    "eight-spotted-forester": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 67650,
+      "sha": "a0cd98d3d583c58484e0e3b4852fdeeb8c6a6253f82fd10cebc0d8b7d9e6cb27"
+    },
     "elegant-grasshopper": {
       "w": 1024,
       "h": 1024,
@@ -283,6 +289,12 @@
       "bytes": 58846,
       "sha": "5c0b2a17f1a46404eb938cdd38d6a9b61fddd094af1b82e97fc221b21cf5a58f"
     },
+    "four-lined-plant-bug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 85630,
+      "sha": "0712f3657814fde9cba11f8c5bf0f9c6a1e2276019fbcb73939c06c13ff57a65"
+    },
     "frog-legged-leaf-beetle": {
       "w": 1024,
       "h": 1024,
@@ -366,6 +378,12 @@
       "h": 1024,
       "bytes": 52596,
       "sha": "215a4b0d9869ec20396e081ad8bee158908d2b586733412eaa83490ba3557274"
+    },
+    "grapevine-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 69940,
+      "sha": "9eb1ad6187737b9d4f3957f28b0b0b2e0dc7942ecf1274a04222e182aa8ee866"
     },
     "green-dragontail": {
       "w": 1024,

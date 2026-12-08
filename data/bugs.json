@@ -2886,5 +2886,62 @@
       "#272321",
       "#d8b98a"
     ]
+  },
+  {
+    "slug": "grapevine-beetle",
+    "commonName": "Grapevine Beetle",
+    "latinName": "Pelidnota punctata",
+    "habitat": "Woodlands, gardens and vineyards in eastern North America",
+    "sizeMm": 23,
+    "sizeKind": "body",
+    "weirdFact": "The adults nibble grape leaves, but their grubs eat decaying wood.",
+    "whyItsCool": "Look closely at the amber shell: the little black dots sit along its edges, not across its back.",
+    "rarity": "common",
+    "order": "Coleoptera",
+    "family": "Scarabaeidae",
+    "colorPalette": [
+      "#D49137",
+      "#7A4928",
+      "#292621"
+    ],
+    "discoveredOn": "2026-12-08"
+  },
+  {
+    "slug": "eight-spotted-forester",
+    "commonName": "Eight-spotted Forester",
+    "latinName": "Alypia octomaculata",
+    "habitat": "Flower-rich woodland edges and openings in eastern North America",
+    "sizeMm": 32,
+    "sizeKind": "wingspan",
+    "weirdFact": "This moth flies in daylight and visits flowers for nectar.",
+    "whyItsCool": "Eight pale spots, two golden shoulder tufts and little orange socks. No wonder it’s easy to mistake for a butterfly.",
+    "rarity": "uncommon",
+    "order": "Lepidoptera",
+    "family": "Noctuidae",
+    "colorPalette": [
+      "#302923",
+      "#E5C66D",
+      "#F0E4CA"
+    ],
+    "discoveredOn": "2026-12-09"
+  },
+  {
+    "slug": "four-lined-plant-bug",
+    "commonName": "Four-lined Plant Bug",
+    "latinName": "Poecilocapsus lineatus",
+    "habitat": "Gardens and herbaceous vegetation in eastern and central North America",
+    "sizeMm": 8,
+    "sizeKind": "body",
+    "weirdFact": "It makes neat round leaf spots by piercing plant tissue; the spots can resemble a fungal leaf disease.",
+    "whyItsCool": "Look for the orange head and four dark racing stripes. The color between them can lean green or gold.",
+    "rarity": "common",
+    "order": "Hemiptera",
+    "family": "Miridae",
+    "colorPalette": [
+      "#A3A449",
+      "#DCA645",
+      "#302D26"
+    ],
+    "discoveredOn": "2026-12-10"
   }
 ]
