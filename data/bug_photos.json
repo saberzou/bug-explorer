@@ -4338,5 +4338,33 @@
       "height": 1280,
       "localPath": "/bugs/photos/four-lined-plant-bug/2.jpg"
     }
+  ],
+  "european-firebug": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/european-firebug/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/European_firebug_%28Pyrrhocoris_apterus%29_2.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:European_firebug_(Pyrrhocoris_apterus)_2.jpg",
+      "credit": "0959kedi",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption": "European Firebug (reference photograph)",
+      "fileTitle": "File:European firebug (Pyrrhocoris apterus) 2.jpg",
+      "width": 2048,
+      "height": 1365,
+      "localPath": "/bugs/photos/european-firebug/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/european-firebug/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Pyrrhocoris_apterus_closeup.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pyrrhocoris_apterus_closeup.jpg",
+      "credit": "LeCardinal",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "European Firebug (reference photograph)",
+      "fileTitle": "File:Pyrrhocoris apterus closeup.jpg",
+      "width": 2325,
+      "height": 1550,
+      "localPath": "/bugs/photos/european-firebug/2.jpg"
+    }
   ]
 }
