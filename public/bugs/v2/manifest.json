@@ -217,6 +217,12 @@
       "bytes": 51408,
       "sha": "064f3796cf12a437d056fca2190d3973dd1b6e3e4772944219f91aa974511144"
     },
+    "european-firebug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 54370,
+      "sha": "f38a169c939c1380a8dafe6134b7b3791f8a39bcfb194ab864e377bc92934160"
+    },
     "european-hornet": {
       "w": 1024,
       "h": 1024,

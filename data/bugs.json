@@ -2943,5 +2943,24 @@
       "#302D26"
     ],
     "discoveredOn": "2026-12-10"
+  },
+  {
+    "colorPalette": [
+      "#E94727",
+      "#AD2B16",
+      "#262625"
+    ],
+    "commonName": "European Firebug",
+    "family": "Pyrrhocoridae",
+    "habitat": "Europe and parts of western Asia; introduced in Utah, where they gather on trees including lindens.",
+    "latinName": "Pyrrhocoris apterus",
+    "order": "Hemiptera",
+    "rarity": "common",
+    "sizeKind": "body",
+    "sizeMm": 10,
+    "slug": "european-firebug",
+    "weirdFact": "Adults and nymphs can gather on the same tree trunk.",
+    "whyItsCool": "Look for two black spots on bright red wings and a dark triangle between them.",
+    "discoveredOn": "2026-12-11"
   }
 ]
