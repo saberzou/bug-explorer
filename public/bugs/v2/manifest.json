@@ -775,6 +775,12 @@
       "bytes": 46836,
       "sha": "f97d295e24d2a5493b897100946092fa38a46e8e738e4470ae5c2cf6c180e264"
     },
+    "spotted-cucumber-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 56822,
+      "sha": "25207654efb13c3e94fbce9dab7c9d4771481aa406464454734e122b155aecbf"
+    },
     "spotted-lanternfly": {
       "w": 1024,
       "h": 1024,

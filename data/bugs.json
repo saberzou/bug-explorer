@@ -2052,6 +2052,25 @@
     ]
   },
   {
+    "colorPalette": [
+      "#BABF3B",
+      "#9CA933",
+      "#282922"
+    ],
+    "commonName": "Spotted Cucumber Beetle",
+    "family": "Chrysomelidae",
+    "habitat": "Gardens and crop fields in North America; adults feed on leaves and flowers.",
+    "latinName": "Diabrotica undecimpunctata",
+    "order": "Coleoptera",
+    "rarity": "common",
+    "sizeKind": "body",
+    "sizeMm": 6,
+    "slug": "spotted-cucumber-beetle",
+    "weirdFact": "Its larvae live underground and feed on roots, including corn roots.",
+    "whyItsCool": "Count its twelve black spots: six on each yellow-green wing cover.",
+    "discoveredOn": "2026-12-14"
+  },
+  {
     "slug": "giant-silkworm-moth-caterpillar",
     "commonName": "Giant Silkworm Moth Caterpillar",
     "latinName": "Lonomia obliqua",
