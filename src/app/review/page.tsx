@@ -9,7 +9,8 @@ import {
   reviewConfigured,
   type QueuedBug,
 } from "@/lib/review";
-import { approve, reject, signIn, signOut, undo } from "./actions";
+import { signIn, signOut } from "./actions";
+import { DecisionControls, DecisionProvider, StatusBadge } from "./decision";
 
 export const dynamic = "force-dynamic";
 
@@ -45,13 +46,6 @@ function whenLabel(iso: string | null, today: string): string {
   return `Was due ${dayLabel(iso)}`;
 }
 
-const STATUS: Record<QueuedBug["decision"], { text: string; cls: string }> = {
-  waiting: { text: "Waiting for you", cls: "bg-zinc-800 text-zinc-200" },
-  updated: { text: "Fixed, review again", cls: "bg-sky-900/70 text-sky-200" },
-  approved: { text: "Approved", cls: "bg-emerald-900/70 text-emerald-200" },
-  "needs-fix": { text: "Waiting for a fix", cls: "bg-rose-900/60 text-rose-200" },
-};
-
 const btn =
   "inline-flex min-h-11 items-center justify-center rounded-xl px-5 text-base font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-200";
 
@@ -66,9 +60,9 @@ function Count({ text, max }: { text: string; max: number }) {
 function Card({ item, today }: { item: QueuedBug; today: string }) {
   const b = item.bug;
   const bg = b?.colorPalette?.[0] ?? "#2a2824";
-  const status = STATUS[item.decision];
-  const open = item.decision === "waiting" || item.decision === "updated";
+  const approvedText = item.date ? `Goes live on ${dayLabel(item.date)}` : "Approved";
   return (
+    <DecisionProvider initial={item.decision}>
     <article className="grid overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-900/60 md:grid-cols-[5fr_7fr]">
       <div className="relative grid place-items-center p-6" style={{ background: bg }}>
         <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-sm font-semibold text-zinc-900">
@@ -83,7 +77,7 @@ function Card({ item, today }: { item: QueuedBug; today: string }) {
 
       <div className="flex flex-col gap-4 p-6 sm:p-8">
         <div className="flex flex-wrap items-center gap-2">
-          <span className={`rounded-full px-3 py-1 text-sm font-medium ${status.cls}`}>{status.text}</span>
+          <StatusBadge />
           <a href={item.url} className="text-sm text-zinc-400 underline-offset-4 hover:underline">
             Pull request #{item.pr}
           </a>
@@ -145,56 +139,10 @@ function Card({ item, today }: { item: QueuedBug; today: string }) {
           </div>
         )}
 
-        {open ? (
-          <div className="flex flex-col gap-3">
-            <form action={approve}>
-              <input type="hidden" name="pr" value={item.pr} />
-              <input type="hidden" name="sha" value={item.sha} />
-              <button className={`${btn} w-full bg-emerald-500 text-zinc-950 hover:bg-emerald-400 sm:w-auto`}>
-                Approve
-              </button>
-            </form>
-            <details className="rounded-2xl bg-zinc-800/70 p-4 [&_summary::-webkit-details-marker]:hidden">
-              <summary className="cursor-pointer list-none font-semibold text-rose-300">Reject…</summary>
-              <form action={reject} className="mt-3 flex flex-col gap-3">
-                <input type="hidden" name="pr" value={item.pr} />
-              <input type="hidden" name="sha" value={item.sha} />
-                <div className="flex flex-wrap gap-2">
-                  {REASONS.map((r) => (
-                    <label key={r} className="inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-full border border-zinc-700 bg-zinc-900 px-3">
-                      <input type="checkbox" name="reason" value={r} className="h-4 w-4 accent-rose-400" />
-                      {r}
-                    </label>
-                  ))}
-                </div>
-                <textarea
-                  name="note"
-                  rows={3}
-                  placeholder="What should change? (optional)"
-                  className="w-full rounded-xl border border-zinc-700 bg-zinc-900 p-3 text-base text-zinc-100"
-                />
-                <button className={`${btn} border border-rose-400 text-rose-200 hover:bg-rose-950 sm:w-fit`}>
-                  Reject and send feedback
-                </button>
-              </form>
-            </details>
-          </div>
-        ) : (
-          <form action={undo} className="flex flex-wrap items-center gap-3">
-            <input type="hidden" name="pr" value={item.pr} />
-              <input type="hidden" name="sha" value={item.sha} />
-            <span className={item.decision === "approved" ? "font-semibold text-emerald-300" : "font-semibold text-rose-300"}>
-              {item.decision === "approved"
-                ? item.date
-                  ? `Goes live on ${dayLabel(item.date)}`
-                  : "Approved"
-                : "Feedback posted on the pull request"}
-            </span>
-            <button className={`${btn} text-zinc-400 hover:text-zinc-100`}>Undo</button>
-          </form>
-        )}
+        <DecisionControls pr={item.pr} sha={item.sha} approvedText={approvedText} reasons={REASONS} />
       </div>
     </article>
+    </DecisionProvider>
   );
 }
 

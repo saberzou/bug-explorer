@@ -173,25 +173,30 @@ export async function loadQueue(): Promise<QueuedBug[]> {
 
 /** True only for an open queue PR, so a forged form can't touch other PRs. */
 /**
- * True when the PR is still an open queue PR and its head is still the commit
- * the review card showed, so a decision never lands on a version Saber didn't see.
+ * The PR's current labels, but only when it is still an open queue PR and its
+ * head is still the commit the review card showed, so a decision never lands
+ * on a version Saber didn't see. Null otherwise.
  */
-export async function isOpenQueuePull(pr: number, sha: string): Promise<boolean> {
-  if (!Number.isInteger(pr) || pr <= 0 || !/^[0-9a-f]{40}$/.test(sha)) return false;
+export async function queuePullLabels(pr: number, sha: string): Promise<string[] | null> {
+  if (!Number.isInteger(pr) || pr <= 0 || !/^[0-9a-f]{40}$/.test(sha)) return null;
   const res = await gh(`/pulls/${pr}`);
-  if (!res.ok) return false;
+  if (!res.ok) return null;
   const p = (await res.json()) as PullSummary & { state: string };
-  return p.state === "open" && p.head.ref.startsWith(QUEUE_PREFIX) && p.head.sha === sha;
+  const ok = p.state === "open" && p.head.ref.startsWith(QUEUE_PREFIX) && p.head.sha === sha;
+  return ok ? p.labels.map((l) => l.name) : null;
 }
 
-export async function addLabels(pr: number, labels: string[]) {
-  const res = await gh(`/issues/${pr}/labels`, { method: "POST", body: JSON.stringify({ labels }) });
-  if (!res.ok) throw new Error(`GitHub answered ${res.status} when adding a label`);
-}
+const REVIEW_LABELS: string[] = Object.values(LABELS);
 
-export async function removeLabel(pr: number, label: string) {
-  const res = await gh(`/issues/${pr}/labels/${encodeURIComponent(label)}`, { method: "DELETE" });
-  if (!res.ok && res.status !== 404) throw new Error(`GitHub answered ${res.status} when removing a label`);
+/**
+ * Sets the PR's review label in one request: keeps every label that isn't a
+ * review label, drops the other review labels, and adds `next` (if any).
+ */
+export async function setReviewLabel(pr: number, current: string[], next: string | null) {
+  const labels = current.filter((l) => !REVIEW_LABELS.includes(l));
+  if (next) labels.push(next);
+  const res = await gh(`/issues/${pr}/labels`, { method: "PUT", body: JSON.stringify({ labels }) });
+  if (!res.ok) throw new Error(`GitHub answered ${res.status} when updating labels`);
 }
 
 export async function comment(pr: number, body: string) {

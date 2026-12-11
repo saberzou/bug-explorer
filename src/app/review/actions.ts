@@ -5,14 +5,16 @@ import { revalidatePath } from "next/cache";
 import {
   COOKIE,
   LABELS,
-  addLabels,
+  REASONS,
   comment,
   digestMatches,
-  isOpenQueuePull,
-  REASONS,
   passwordDigest,
-  removeLabel,
+  queuePullLabels,
+  setReviewLabel,
 } from "@/lib/review";
+
+/** What a decision button gets back, so the page can say when something didn't save. */
+export type ActionResult = { ok: true } | { ok: false; message: string };
 
 async function signedIn(): Promise<boolean> {
   const jar = await cookies();
@@ -43,28 +45,37 @@ export async function signOut() {
   revalidatePath("/review");
 }
 
-async function guard(formData: FormData): Promise<number | null> {
-  if (!(await signedIn())) return null;
+/**
+ * Runs a decision on one queued bug. Checks the sign-in and that the bug is
+ * still the version the card showed, then hands over its current labels.
+ */
+async function decide(
+  formData: FormData,
+  run: (pr: number, labels: string[]) => Promise<void>,
+): Promise<ActionResult> {
+  if (!(await signedIn())) return { ok: false, message: "Please sign in again." };
   const pr = Number(formData.get("pr"));
   const sha = String(formData.get("sha") ?? "");
-  if (await isOpenQueuePull(pr, sha)) return pr;
-  // The bug changed (or closed) since the page loaded: refresh to show the new version.
-  revalidatePath("/review");
-  return null;
+  try {
+    const labels = await queuePullLabels(pr, sha);
+    if (!labels) {
+      revalidatePath("/review");
+      return { ok: false, message: "This bug changed since the page loaded, so I refreshed it." };
+    }
+    await run(pr, labels);
+    revalidatePath("/review");
+    return { ok: true };
+  } catch (e) {
+    revalidatePath("/review");
+    return { ok: false, message: e instanceof Error ? e.message : "Couldn't reach GitHub." };
+  }
 }
 
-export async function approve(formData: FormData) {
-  const pr = await guard(formData);
-  if (pr === null) return;
-  await removeLabel(pr, LABELS.needsFix);
-  await removeLabel(pr, LABELS.updated);
-  await addLabels(pr, [LABELS.approved]);
-  revalidatePath("/review");
+export async function approve(formData: FormData): Promise<ActionResult> {
+  return decide(formData, (pr, labels) => setReviewLabel(pr, labels, LABELS.approved));
 }
 
-export async function reject(formData: FormData) {
-  const pr = await guard(formData);
-  if (pr === null) return;
+export async function reject(formData: FormData): Promise<ActionResult> {
   const reasons = formData
     .getAll("reason")
     .map(String)
@@ -78,17 +89,11 @@ export async function reject(formData: FormData) {
     "",
     "_Logged from the Bug Explorer review page. Push a new version to this branch and it goes back for review._",
   ];
-  await removeLabel(pr, LABELS.approved);
-  await removeLabel(pr, LABELS.updated);
-  await addLabels(pr, [LABELS.needsFix]);
-  await comment(pr, lines.join("\n"));
-  revalidatePath("/review");
+  return decide(formData, async (pr, labels) => {
+    await Promise.all([setReviewLabel(pr, labels, LABELS.needsFix), comment(pr, lines.join("\n"))]);
+  });
 }
 
-export async function undo(formData: FormData) {
-  const pr = await guard(formData);
-  if (pr === null) return;
-  await removeLabel(pr, LABELS.approved);
-  await removeLabel(pr, LABELS.needsFix);
-  revalidatePath("/review");
+export async function undo(formData: FormData): Promise<ActionResult> {
+  return decide(formData, (pr, labels) => setReviewLabel(pr, labels, null));
 }
