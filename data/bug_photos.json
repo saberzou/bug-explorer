@@ -3023,6 +3023,34 @@
       "localPath": "/bugs/photos/feather-legged-assassin-bug/2.jpg"
     }
   ],
+  "spotted-cucumber-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/spotted-cucumber-beetle/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Knapweed_-_Centaurea_species_and_Spotted_Cucumber_Beetle_-_Diabrotica_undecimpunctata%2C_Julie_Metz_Wetlands%2C_Woodbridge%2C_Virginia.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Knapweed_-_Centaurea_species_and_Spotted_Cucumber_Beetle_-_Diabrotica_undecimpunctata%2C_Julie_Metz_Wetlands%2C_Woodbridge%2C_Virginia.jpg",
+      "credit": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Spotted Cucumber Beetle (reference photograph)",
+      "fileTitle": "File:Knapweed - Centaurea species and Spotted Cucumber Beetle - Diabrotica undecimpunctata, Julie Metz Wetlands, Woodbridge, Virginia.jpg",
+      "width": 5184,
+      "height": 3456,
+      "localPath": "/bugs/photos/spotted-cucumber-beetle/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/spotted-cucumber-beetle/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Diabrotica_undecimpunctata_on_tomato_plant.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Diabrotica_undecimpunctata_on_tomato_plant.jpg",
+      "credit": "GTBacchus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Spotted Cucumber Beetle (reference photograph)",
+      "fileTitle": "File:Diabrotica undecimpunctata on tomato plant.jpg",
+      "width": 1600,
+      "height": 1200,
+      "localPath": "/bugs/photos/spotted-cucumber-beetle/2.jpg"
+    }
+  ],
   "giant-silkworm-moth-caterpillar": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/IMG_lonomia_obliqua123.jpg/1280px-IMG_lonomia_obliqua123.jpg",
