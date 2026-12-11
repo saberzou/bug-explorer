@@ -46,7 +46,11 @@ export async function signOut() {
 async function guard(formData: FormData): Promise<number | null> {
   if (!(await signedIn())) return null;
   const pr = Number(formData.get("pr"));
-  return (await isOpenQueuePull(pr)) ? pr : null;
+  const sha = String(formData.get("sha") ?? "");
+  if (await isOpenQueuePull(pr, sha)) return pr;
+  // The bug changed (or closed) since the page loaded: refresh to show the new version.
+  revalidatePath("/review");
+  return null;
 }
 
 export async function approve(formData: FormData) {

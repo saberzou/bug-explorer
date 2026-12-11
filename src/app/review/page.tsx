@@ -149,6 +149,7 @@ function Card({ item, today }: { item: QueuedBug; today: string }) {
           <div className="flex flex-col gap-3">
             <form action={approve}>
               <input type="hidden" name="pr" value={item.pr} />
+              <input type="hidden" name="sha" value={item.sha} />
               <button className={`${btn} w-full bg-emerald-500 text-zinc-950 hover:bg-emerald-400 sm:w-auto`}>
                 Approve
               </button>
@@ -157,6 +158,7 @@ function Card({ item, today }: { item: QueuedBug; today: string }) {
               <summary className="cursor-pointer list-none font-semibold text-rose-300">Reject…</summary>
               <form action={reject} className="mt-3 flex flex-col gap-3">
                 <input type="hidden" name="pr" value={item.pr} />
+              <input type="hidden" name="sha" value={item.sha} />
                 <div className="flex flex-wrap gap-2">
                   {REASONS.map((r) => (
                     <label key={r} className="inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-full border border-zinc-700 bg-zinc-900 px-3">
@@ -180,6 +182,7 @@ function Card({ item, today }: { item: QueuedBug; today: string }) {
         ) : (
           <form action={undo} className="flex flex-wrap items-center gap-3">
             <input type="hidden" name="pr" value={item.pr} />
+              <input type="hidden" name="sha" value={item.sha} />
             <span className={item.decision === "approved" ? "font-semibold text-emerald-300" : "font-semibold text-rose-300"}>
               {item.decision === "approved"
                 ? item.date

@@ -172,12 +172,16 @@ export async function loadQueue(): Promise<QueuedBug[]> {
 }
 
 /** True only for an open queue PR, so a forged form can't touch other PRs. */
-export async function isOpenQueuePull(pr: number): Promise<boolean> {
-  if (!Number.isInteger(pr) || pr <= 0) return false;
+/**
+ * True when the PR is still an open queue PR and its head is still the commit
+ * the review card showed, so a decision never lands on a version Saber didn't see.
+ */
+export async function isOpenQueuePull(pr: number, sha: string): Promise<boolean> {
+  if (!Number.isInteger(pr) || pr <= 0 || !/^[0-9a-f]{40}$/.test(sha)) return false;
   const res = await gh(`/pulls/${pr}`);
   if (!res.ok) return false;
   const p = (await res.json()) as PullSummary & { state: string };
-  return p.state === "open" && p.head.ref.startsWith(QUEUE_PREFIX);
+  return p.state === "open" && p.head.ref.startsWith(QUEUE_PREFIX) && p.head.sha === sha;
 }
 
 export async function addLabels(pr: number, labels: string[]) {
