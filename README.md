@@ -1,24 +1,25 @@
 # Bug Explorer 🐛
 
 A slowly-growing curio cabinet of rare, real-world insects. Each circle on the
-pannable grid is one bug. Tap to inspect. New specimen added daily by Axel's
-content cron.
+pannable grid is one bug. Tap to inspect. New specimens are queued as pull
+requests, approved on the daily review page, and released on their date by
+`.github/workflows/release-approved-bugs.yml`.
 
-**Live site:** _(set after first Vercel deploy)_
-**Stack:** Next.js 15 (App Router) · TypeScript · Tailwind v4 · Framer Motion · Vercel
+**Live site:** https://bug-explorer.vercel.app
+**Stack:** Next.js 16 (App Router) · TypeScript · Tailwind v4 · Framer Motion · Vercel
 
 ---
 
 ## Roles
 
-- **Saber** — PM
-- **Atticus** — coder (framework, repo, site)
-- **Axel** — creative, content, QA (daily image gen, copy, schema, testing)
+- **Saber** — PM, reviews and approves each queued bug
+- Coding agents (Codex, Claude) work on branches and open PRs; see `AGENTS.md`.
+  The earlier OpenClaw agents (Axel, Atticus) are retired.
 
 ## Content drop convention
 
-This is the contract the daily cron writes to. **Do not break it without telling
-Atticus.**
+This is the contract every new specimen follows. **Do not break it without
+Saber's OK.**
 
 ### 1. Image
 
@@ -52,7 +53,7 @@ Append (or upsert by `slug`) one entry to `data/bugs.json`. Schema:
 }
 ```
 
-### 3. Rarity distribution (Axel's bias)
+### 3. Rarity distribution
 
 - 60% common — ringed in zinc
 - 25% uncommon — ringed in emerald
@@ -73,6 +74,8 @@ existing positions.
 - `/` — pannable grid of all bugs
 - `/bug/<slug>` — single bug detail page (deeplinkable, share-friendly,
   static-generated at build time via `generateStaticParams`)
+- `/lab` — Breeding Lab (uses `/api/breed`, also called by the iOS app)
+- `/review` — password-protected daily review of queued bugs
 
 ## Local development
 
