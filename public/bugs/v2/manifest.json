@@ -103,6 +103,12 @@
       "bytes": 54662,
       "sha": "60d72f634e21b448346dabf7c8673cb5207361a45ea474e30bbc2357b3b81567"
     },
+    "common-buckeye": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 86490,
+      "sha": "be0ac95812da6c9bcee96374de3c4e9f6a9dd3c16f4798e33f2c8e7b2c01022a"
+    },
     "common-earwig": {
       "w": 1024,
       "h": 1024,

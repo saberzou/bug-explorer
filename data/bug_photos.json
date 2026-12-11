@@ -1078,6 +1078,34 @@
       "localPath": "/bugs/photos/mantis-lacewing/2.jpg"
     }
   ],
+  "common-buckeye": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/common-buckeye/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Commonbuckeye.JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Commonbuckeye.JPG",
+      "credit": "Peter Craig",
+      "license": "Public domain by photographer",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Commonbuckeye.JPG#Licensing",
+      "caption": "Common Buckeye (reference photograph)",
+      "fileTitle": "File:Commonbuckeye.JPG",
+      "width": 300,
+      "height": 300,
+      "localPath": "/bugs/photos/common-buckeye/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/common-buckeye/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Junonia_coeniaPCCA20051015-1147B.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Junonia_coeniaPCCA20051015-1147B.jpg",
+      "credit": "Patrick Coin",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "caption": "Common Buckeye (reference photograph)",
+      "fileTitle": "File:Junonia coeniaPCCA20051015-1147B.jpg",
+      "width": 512,
+      "height": 370,
+      "localPath": "/bugs/photos/common-buckeye/2.jpg"
+    }
+  ],
   "mole-cricket": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Gryllotalpa_gryllotalpa_01.JPG/1280px-Gryllotalpa_gryllotalpa_01.JPG",

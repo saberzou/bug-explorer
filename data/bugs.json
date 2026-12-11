@@ -741,6 +741,25 @@
     ]
   },
   {
+    "colorPalette": [
+      "#74482D",
+      "#D7712C",
+      "#DFC49A"
+    ],
+    "commonName": "Common Buckeye",
+    "family": "Nymphalidae",
+    "habitat": "Open, sunny fields, paths and roadsides across much of the United States.",
+    "latinName": "Junonia coenia",
+    "order": "Lepidoptera",
+    "rarity": "common",
+    "sizeKind": "wingspan",
+    "sizeMm": 55,
+    "slug": "common-buckeye",
+    "weirdFact": "The large wing eyespots may startle predators, although individual butterflies vary in color.",
+    "whyItsCool": "Two burnt-orange bars and an ivory band mark each forewing, with eyespots on all four wings.",
+    "discoveredOn": "2026-12-13"
+  },
+  {
     "slug": "lubber-grasshopper",
     "commonName": "Eastern Lubber Grasshopper",
     "latinName": "Romalea microptera",
