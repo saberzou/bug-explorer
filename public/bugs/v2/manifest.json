@@ -373,6 +373,12 @@
       "bytes": 51034,
       "sha": "5226c50bca4860a4cd7cf0ea058163d5d1fd7ac494b355da2cfd6d6e5c3dbdf6"
     },
+    "goldenrod-soldier-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 58050,
+      "sha": "db521d633b8111d0f4371fac6f922a27b17ec8c25ce387faf899a81efc581de0"
+    },
     "goliath-beetle": {
       "w": 1024,
       "h": 1024,
