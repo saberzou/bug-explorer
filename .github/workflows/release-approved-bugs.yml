@@ -5,13 +5,17 @@ name: release-approved-bugs
 # Saber reviews each queued bug (one PR per bug from an archer/queue-<slug>
 # branch, titled "Queue <Name> for YYYY-MM-DD") on the daily review page.
 # Approving a bug adds the "approved" label to its PR. Every day just after
-# midnight Shanghai time, this job squash-merges each approved queue PR whose
+# midnight Shanghai time (and whenever a PR is labelled approved), this job squash-merges each approved queue PR whose
 # date has arrived, oldest first, once its checks have passed. Merging to main
 # deploys it through Vercel. Rejected bugs are closed by hand and never merge.
 
 on:
   schedule:
     - cron: "5 16 * * *" # 00:05 Asia/Shanghai
+  # Also run the moment a bug is approved, so approving on (or after) its date
+  # puts it live straight away instead of waiting for the next midnight.
+  pull_request:
+    types: [labeled]
   workflow_dispatch:
 
 permissions:
@@ -26,6 +30,7 @@ concurrency:
 
 jobs:
   release:
+    if: github.event_name != 'pull_request' || github.event.label.name == 'approved'
     runs-on: ubuntu-latest
     steps:
       - name: Merge approved queue PRs whose date has arrived
