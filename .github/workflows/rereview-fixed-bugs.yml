@@ -1,0 +1,39 @@
+name: rereview-fixed-bugs
+
+# When Saber rejects a queued bug on the review page, its PR gets the
+# "needs-fix" label and a comment with the reasons. As soon as a new version is
+# pushed to that archer/queue-* branch, this swaps "needs-fix" for "updated",
+# which puts the bug back on the review page as "Fixed, review again".
+# A push to an approved bug also clears "approved", so a version Saber hasn't
+# seen never goes live; it returns to the review page as "Waiting for you".
+
+on:
+  pull_request:
+    types: [synchronize]
+
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  back-to-review:
+    if: >-
+      startsWith(github.event.pull_request.head.ref, 'archer/queue-') &&
+      (contains(github.event.pull_request.labels.*.name, 'needs-fix') ||
+       contains(github.event.pull_request.labels.*.name, 'approved'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send the bug back for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          NEEDS_FIX: ${{ contains(github.event.pull_request.labels.*.name, 'needs-fix') }}
+          APPROVED: ${{ contains(github.event.pull_request.labels.*.name, 'approved') }}
+        run: |
+          if [[ "$APPROVED" == "true" ]]; then
+            gh pr edit "$PR" --repo "$REPO" --remove-label approved
+          fi
+          if [[ "$NEEDS_FIX" == "true" ]]; then
+            gh pr edit "$PR" --repo "$REPO" --remove-label needs-fix --add-label updated
+          fi
