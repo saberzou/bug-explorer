@@ -17,6 +17,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  checks: read   # gh pr checks reads the PR's check runs
+  statuses: read # and its commit statuses (Vercel)
 
 concurrency:
   group: release-approved-bugs
