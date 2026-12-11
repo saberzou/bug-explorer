@@ -140,7 +140,7 @@ export async function loadQueue(): Promise<QueuedBug[]> {
       const bug = rows?.find((b) => b.slug === slug) ?? null;
       const rawPhotos = (bug?.photos?.length ? bug.photos : photoMap?.[slug]) ?? [];
       const photos: BugPhoto[] = (rawPhotos as Array<RawPhoto & Partial<BugPhoto>>)
-        .map((ph) => {
+        .map((ph): BugPhoto | null => {
           const local = ph.localPath ?? ph.src;
           if (!local) return null;
           const src = local.startsWith("http") ? local : `${RAW}/${sha}/public${local}`;
