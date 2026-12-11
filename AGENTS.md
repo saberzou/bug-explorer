@@ -78,3 +78,10 @@ pnpm install
 pnpm dev      # http://localhost:3000
 pnpm build    # production build (static export of all bug pages)
 ```
+
+
+## Workspace hygiene and deployment
+
+- Follow the Mac's shared Codex working conventions. Use a named Git worktree for branch work; start from the existing repository rather than cloning another copy.
+- Leave the dedicated catalog job checkout in place. Do not move it or use it for unrelated development.
+- Vercel deployments require explicit approval. Check whether a branch push will trigger one before pushing.
