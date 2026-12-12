@@ -40,9 +40,9 @@ function whenLabel(iso: string | null, today: string): string {
   const diff = Math.round(
     (Date.parse(`${iso}T00:00:00Z`) - Date.parse(`${today}T00:00:00Z`)) / 864e5,
   );
-  if (diff === 0) return "Goes live today";
-  if (diff === 1) return "Goes live tomorrow";
-  if (diff > 1) return `Goes live ${dayLabel(iso)}`;
+  if (diff === 0) return "Dated today";
+  if (diff === 1) return "Dated tomorrow";
+  if (diff > 1) return `Dated ${dayLabel(iso)}`;
   return `Was due ${dayLabel(iso)}`;
 }
 
@@ -60,7 +60,7 @@ function Count({ text, max }: { text: string; max: number }) {
 function Card({ item, today }: { item: QueuedBug; today: string }) {
   const b = item.bug;
   const bg = b?.colorPalette?.[0] ?? "#2a2824";
-  const approvedText = item.date ? `Goes live on ${dayLabel(item.date)}` : "Approved";
+  const approvedText = item.date ? `Queued for ${dayLabel(item.date)}` : "Approved";
   return (
     <DecisionProvider initial={item.decision}>
     <article className="grid overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-900/60 md:grid-cols-[5fr_7fr]">
@@ -139,7 +139,8 @@ function Card({ item, today }: { item: QueuedBug; today: string }) {
           </div>
         )}
 
-        <DecisionControls pr={item.pr} sha={item.sha} approvedText={approvedText} reasons={REASONS} />
+        {item.packet ? <DecisionControls pr={item.pr} sha={item.sha} approvedText={approvedText} reasons={REASONS} /> :
+          <p className="text-sm text-zinc-400">Review is paused until the artwork and both credited photos are ready.</p>}
       </div>
     </article>
     </DecisionProvider>
@@ -220,7 +221,7 @@ export default async function ReviewPage() {
         <Card key={item.pr} item={item} today={today} />
       ))}
       <p className="text-sm text-zinc-500">
-        Approved bugs go live at 12:05 AM Shanghai time on their date. Rejecting posts your reasons on the pull request; a new push brings the bug back here marked “Fixed, review again”.
+        The daily job checks the queue around 7:00 a.m. China time. Approve applies only to this artwork and its reference photos. If they change, review the new version.
       </p>
     </Shell>
   );

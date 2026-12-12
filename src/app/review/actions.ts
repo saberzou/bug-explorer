@@ -4,13 +4,10 @@ import { cookies } from "next/headers";
 import { revalidatePath } from "next/cache";
 import {
   COOKIE,
-  LABELS,
   REASONS,
-  comment,
   digestMatches,
   passwordDigest,
-  queuePullLabels,
-  setReviewLabel,
+  saveReviewDecision,
 } from "@/lib/review";
 
 /** What a decision button gets back, so the page can say when something didn't save. */
@@ -51,18 +48,16 @@ export async function signOut() {
  */
 async function decide(
   formData: FormData,
-  run: (pr: number, labels: string[]) => Promise<void>,
+  run: (pr: number, sha: string) => Promise<boolean>,
 ): Promise<ActionResult> {
   if (!(await signedIn())) return { ok: false, message: "Please sign in again." };
   const pr = Number(formData.get("pr"));
   const sha = String(formData.get("sha") ?? "");
   try {
-    const labels = await queuePullLabels(pr, sha);
-    if (!labels) {
+    if (!(await run(pr, sha))) {
       revalidatePath("/review");
-      return { ok: false, message: "This bug changed since the page loaded, so I refreshed it." };
+      return { ok: false, message: "This revision changed or its artwork or photos are unavailable. Please review it again." };
     }
-    await run(pr, labels);
     revalidatePath("/review");
     return { ok: true };
   } catch (e) {
@@ -72,7 +67,7 @@ async function decide(
 }
 
 export async function approve(formData: FormData): Promise<ActionResult> {
-  return decide(formData, (pr, labels) => setReviewLabel(pr, labels, LABELS.approved));
+  return decide(formData, (pr, sha) => saveReviewDecision(pr, sha, "approved"));
 }
 
 export async function reject(formData: FormData): Promise<ActionResult> {
@@ -89,11 +84,9 @@ export async function reject(formData: FormData): Promise<ActionResult> {
     "",
     "_Logged from the Bug Explorer review page. Push a new version to this branch and it goes back for review._",
   ];
-  return decide(formData, async (pr, labels) => {
-    await Promise.all([setReviewLabel(pr, labels, LABELS.needsFix), comment(pr, lines.join("\n"))]);
-  });
+  return decide(formData, (pr, sha) => saveReviewDecision(pr, sha, "needs-fix", lines.join("\n")));
 }
 
 export async function undo(formData: FormData): Promise<ActionResult> {
-  return decide(formData, (pr, labels) => setReviewLabel(pr, labels, null));
+  return decide(formData, (pr, sha) => saveReviewDecision(pr, sha, "waiting"));
 }

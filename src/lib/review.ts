@@ -1,15 +1,14 @@
 import { createHash, timingSafeEqual } from "node:crypto";
 import type { Bug, BugPhoto } from "./types";
+import { latestReceipt, receiptBody, type IssueComment, type Packet, type ReviewDecision } from "./review-receipt";
 
 /**
  * Server-side helpers for the private daily review page (/review).
  *
  * Each queued bug is an open pull request from an `archer/queue-<slug>` branch
- * titled "Queue <Name> for YYYY-MM-DD". Saber's decision is stored on the PR
- * itself as a label, so GitHub is the log:
- *   approved  -> the release-approved-bugs workflow merges it on its date
- *   needs-fix -> reasons are posted as a PR comment; a new push to the branch
- *                swaps the label for `updated` (rereview-fixed-bugs workflow)
+ * titled "Queue <Name> for YYYY-MM-DD". A signed-in review click appends an
+ * owner-authored receipt bound to the shown commit. Labels are legacy UI hints
+ * only; the hosted publisher verifies the exact receipt independently.
  *
  * Needs two Vercel env vars (never committed):
  *   REVIEW_PASSWORD       the password for /review
@@ -83,13 +82,15 @@ export interface QueuedBug {
   bug: Bug | null;
   art: string;
   photos: BugPhoto[];
+  packet: Packet | null;
 }
 
 interface PullSummary {
   number: number;
   title: string;
   html_url: string;
-  head: { ref: string; sha: string };
+  head: { ref: string; sha: string; repo?: { full_name: string } };
+  base: { ref: string };
   labels: { name: string }[];
 }
 
@@ -97,8 +98,14 @@ export function dateFromTitle(title: string): string | null {
   return title.match(/for (\d{4}-\d{2}-\d{2})/)?.[1] ?? null;
 }
 
-function decisionFrom(labels: string[]): Decision {
-  if (labels.includes(LABELS.approved)) return "approved";
+// These two grandfathered heads were approved through the existing private
+// queue, independently of their old labels. All other labels need a receipt.
+const preCutover: Partial<Record<number, string>> = {
+  13: "23f1b451c086a9becafeb27f2e320c9a306ef093",
+  14: "25655cc9ccdda4050f5afd3963e382b3268dafbb",
+};
+function decisionFrom(pr: number, head: string, labels: string[]): Decision {
+  if (labels.includes(LABELS.approved)) return preCutover[pr] === head ? "approved" : "updated";
   if (labels.includes(LABELS.needsFix)) return "needs-fix";
   if (labels.includes(LABELS.updated)) return "updated";
   return "waiting";
@@ -123,7 +130,23 @@ async function openQueuePulls(): Promise<PullSummary[]> {
   const res = await gh(`/pulls?state=open&per_page=100`);
   if (!res.ok) throw new Error(`GitHub answered ${res.status} when listing pull requests`);
   const pulls = (await res.json()) as PullSummary[];
-  return pulls.filter((p) => p.head.ref.startsWith(QUEUE_PREFIX));
+  return pulls.filter(isQueuePull);
+}
+
+function isQueuePull(p: PullSummary): boolean {
+  return p.head.repo?.full_name === `${OWNER}/${REPO}` && p.base.ref === "main" &&
+    /^archer\/queue-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.head.ref);
+}
+
+export async function reviewComments(pr: number): Promise<IssueComment[]> {
+  const all: IssueComment[] = [];
+  for (let page = 1; page <= 10; page++) {
+    const res = await gh(`/issues/${pr}/comments?per_page=100&page=${page}`);
+    if (!res.ok) throw new Error("Could not verify the saved review decision.");
+    all.push(...(await res.json()) as IssueComment[]);
+    if (!res.headers.get("link")?.includes('rel="next"')) return all;
+  }
+  throw new Error("Could not read the complete review history.");
 }
 
 /** Every open queued bug, oldest date first, with its data read from the PR's own commit. */
@@ -133,9 +156,10 @@ export async function loadQueue(): Promise<QueuedBug[]> {
     pulls.map(async (p): Promise<QueuedBug> => {
       const slug = p.head.ref.slice(QUEUE_PREFIX.length);
       const sha = p.head.sha;
-      const [rows, photoMap] = await Promise.all([
+      const [rows, photoMap, comments] = await Promise.all([
         rawJson<Bug[]>(sha, "data/bugs.json"),
         rawJson<Record<string, RawPhoto[]>>(sha, "data/bug_photos.json"),
+        reviewComments(p.number),
       ]);
       const bug = rows?.find((b) => b.slug === slug) ?? null;
       const rawPhotos = (bug?.photos?.length ? bug.photos : photoMap?.[slug]) ?? [];
@@ -154,14 +178,23 @@ export async function loadQueue(): Promise<QueuedBug[]> {
         })
         .filter((x): x is BugPhoto => x !== null)
         .slice(0, 2);
+      const date = bug?.discoveredOn ?? null;
+      const packet = date && date === dateFromTitle(p.title) && rawPhotos.length === 2 &&
+        new Set(photos.map(ph => ph.src)).size === 2 &&
+        (rawPhotos as Array<RawPhoto & Partial<BugPhoto>>).every(ph =>
+          /^\/bugs\/photos\/[A-Za-z0-9_./-]+$/.test(ph.localPath ?? ph.src ?? "") &&
+          !(ph.localPath ?? ph.src ?? "").split("/").includes("..") &&
+          Boolean(ph.credit && ph.license && ph.licenseUrl && (ph.descriptionUrl ?? ph.sourceUrl)))
+          ? { pr: p.number, head: sha, slug, date } : null;
       return {
         pr: p.number,
         url: p.html_url,
         sha,
         slug,
         title: p.title,
-        date: bug?.discoveredOn ?? dateFromTitle(p.title),
-        decision: decisionFrom(p.labels.map((l) => l.name)),
+        date,
+        decision: (packet && latestReceipt(packet, comments)?.decision) || decisionFrom(p.number, sha, p.labels.map((l) => l.name)),
+        packet,
         bug,
         art: `${RAW}/${sha}/public/bugs/v2/512/${slug}.webp`,
         photos,
@@ -171,35 +204,27 @@ export async function loadQueue(): Promise<QueuedBug[]> {
   return items.sort((a, b) => (a.date ?? "9999").localeCompare(b.date ?? "9999") || a.pr - b.pr);
 }
 
-/** True only for an open queue PR, so a forged form can't touch other PRs. */
-/**
- * The PR's current labels, but only when it is still an open queue PR and its
- * head is still the commit the review card showed, so a decision never lands
- * on a version Saber didn't see. Null otherwise.
- */
-export async function queuePullLabels(pr: number, sha: string): Promise<string[] | null> {
-  if (!Number.isInteger(pr) || pr <= 0 || !/^[0-9a-f]{40}$/.test(sha)) return null;
-  const res = await gh(`/pulls/${pr}`);
-  if (!res.ok) return null;
-  const p = (await res.json()) as PullSummary & { state: string };
-  const ok = p.state === "open" && p.head.ref.startsWith(QUEUE_PREFIX) && p.head.sha === sha;
-  return ok ? p.labels.map((l) => l.name) : null;
-}
-
-const REVIEW_LABELS: string[] = Object.values(LABELS);
-
-/**
- * Sets the PR's review label in one request: keeps every label that isn't a
- * review label, drops the other review labels, and adds `next` (if any).
- */
-export async function setReviewLabel(pr: number, current: string[], next: string | null) {
-  const labels = current.filter((l) => !REVIEW_LABELS.includes(l));
-  if (next) labels.push(next);
-  const res = await gh(`/issues/${pr}/labels`, { method: "PUT", body: JSON.stringify({ labels }) });
-  if (!res.ok) throw new Error(`GitHub answered ${res.status} when updating labels`);
-}
-
-export async function comment(pr: number, body: string) {
+export async function saveReviewDecision(pr: number, sha: string, decision: ReviewDecision, feedback = "") {
+  if (!Number.isSafeInteger(pr) || pr < 1 || !/^[0-9a-f]{40}$/.test(sha)) return false;
+  const card = (await loadQueue()).find(q => q.pr === pr && q.sha === sha);
+  if (!card?.packet) return false;
+  if (decision === "approved") {
+    const found = await Promise.all([card.art, ...card.photos.map(ph => ph.src)].map(url =>
+      fetch(url, { method: "HEAD", cache: "no-store" })));
+    if (found.some(r => !r.ok)) return false;
+  }
+  const current = await gh(`/pulls/${pr}`);
+  if (!current.ok) throw new Error("Could not verify the current review revision.");
+  const pull = (await current.json()) as PullSummary & { state: string };
+  if (pull.state !== "open" || !isQueuePull(pull) || pull.head.sha !== sha ||
+      dateFromTitle(pull.title) !== card.packet.date) return false;
+  const body = receiptBody(card.packet, decision) + "\n\n" +
+    (feedback || (decision === "approved" ? "Approved this revision on Daily Review." : "Withdrew the decision on Daily Review."));
   const res = await gh(`/issues/${pr}/comments`, { method: "POST", body: JSON.stringify({ body }) });
-  if (!res.ok) throw new Error(`GitHub answered ${res.status} when posting a comment`);
+  if (!res.ok) throw new Error("Decision could not be saved. Please try again.");
+  const saved = (await res.json()) as IssueComment;
+  const verified = latestReceipt(card.packet, await reviewComments(pr));
+  if (verified?.id !== saved.id || verified.decision !== decision)
+    throw new Error("Could not confirm this decision. Refresh the card before retrying.");
+  return true;
 }
