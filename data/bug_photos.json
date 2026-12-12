@@ -1834,16 +1834,16 @@
       "localPath": "/bugs/photos/sylphina-angel/1.jpg"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Chorinea_sylphina.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Chorinea_sylphina.jpg",
-      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chorinea_sylphina.jpg",
-      "credit": "Mercedes Lisón Martín",
-      "license": "GPL",
-      "licenseUrl": "http://www.gnu.org/licenses/gpl.html",
-      "caption": "Chorinea sylphina",
-      "fileTitle": "File:Chorinea sylphina.jpg",
-      "width": 640,
-      "height": 480,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chorinea_sylphina_583775594.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chorinea_sylphina_583775594.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chorinea_sylphina_583775594.jpg",
+      "credit": "ecovore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Chorinea sylphina in Peru (resized).",
+      "fileTitle": "File:Chorinea sylphina 583775594.jpg",
+      "width": 1202,
+      "height": 1280,
       "localPath": "/bugs/photos/sylphina-angel/2.jpg"
     }
   ],
