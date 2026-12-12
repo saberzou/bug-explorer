@@ -13,7 +13,7 @@ import { approve, reject, undo, type ActionResult } from "./actions";
 
 const STATUS: Record<Decision, { text: string; cls: string }> = {
   waiting: { text: "Waiting for you", cls: "bg-zinc-800 text-zinc-200" },
-  updated: { text: "Fixed, review again", cls: "bg-sky-900/70 text-sky-200" },
+  updated: { text: "Review this version", cls: "bg-sky-900/70 text-sky-200" },
   approved: { text: "Approved", cls: "bg-emerald-900/70 text-emerald-200" },
   "needs-fix": { text: "Waiting for a fix", cls: "bg-rose-900/60 text-rose-200" },
 };
@@ -90,10 +90,14 @@ export function DecisionControls({
       if (busy) return;
       setError(null);
       setBusy(true);
-      setDecision(next);
-      const res = await action(fd);
-      if (res.ok) onSaved?.();
-      else setError(res.message);
+      if (next !== "approved") setDecision(next);
+      try {
+        const res = await action(fd);
+        if (res.ok) onSaved?.();
+        else setError(res.message);
+      } catch {
+        setError("Could not confirm the decision. Refresh the card before retrying.");
+      }
     };
   }
 
