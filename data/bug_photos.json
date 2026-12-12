@@ -1,4 +1,32 @@
 {
+  "scarlet-lily-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/scarlet-lily-beetle/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Chrysomelidae_-_Lilioceris_lilii.JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chrysomelidae_-_Lilioceris_lilii.JPG",
+      "credit": "Hectonichus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Scarlet Lily Beetle (reference photograph)",
+      "fileTitle": "File:Chrysomelidae - Lilioceris lilii.JPG",
+      "width": 1506,
+      "height": 1131,
+      "localPath": "/bugs/photos/scarlet-lily-beetle/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/scarlet-lily-beetle/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Lilioceris_lilii_Scarlet_lily_beetle.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lilioceris_lilii_Scarlet_lily_beetle.jpg",
+      "credit": "Jcart1534",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Scarlet Lily Beetle (reference photograph)",
+      "fileTitle": "File:Lilioceris lilii Scarlet lily beetle.jpg",
+      "width": 2931,
+      "height": 1954,
+      "localPath": "/bugs/photos/scarlet-lily-beetle/2.jpg"
+    }
+  ],
   "helmeted-treehopper": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Cyphonia_clavata.jpg/1280px-Cyphonia_clavata.jpg",
