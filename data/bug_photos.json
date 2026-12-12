@@ -4394,5 +4394,33 @@
       "height": 1550,
       "localPath": "/bugs/photos/european-firebug/2.jpg"
     }
+  ],
+  "goldenrod-soldier-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/goldenrod-soldier-beetle/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Goldenrod_Soldier_Beetle_%28Chauliognathus_pensylvanicus%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Goldenrod_Soldier_Beetle_(Chauliognathus_pensylvanicus).jpg",
+      "credit": "Wildreturn",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Goldenrod Soldier Beetle (reference photograph; resized)",
+      "fileTitle": "File:Goldenrod Soldier Beetle (Chauliognathus pensylvanicus).jpg",
+      "width": 1280,
+      "height": 1226,
+      "localPath": "/bugs/photos/goldenrod-soldier-beetle/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/goldenrod-soldier-beetle/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Goldenrod_Soldier_Beetle%2C_Chauliognathus_pensylvanicus_%2830874424778%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Goldenrod_Soldier_Beetle,_Chauliognathus_pensylvanicus_(30874424778).jpg",
+      "credit": "Andy Reago & Chrissy McClarren",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Goldenrod Soldier Beetle (reference photograph; resized)",
+      "fileTitle": "File:Goldenrod Soldier Beetle, Chauliognathus pensylvanicus (30874424778).jpg",
+      "width": 1154,
+      "height": 1280,
+      "localPath": "/bugs/photos/goldenrod-soldier-beetle/2.jpg"
+    }
   ]
 }
