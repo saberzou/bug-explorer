@@ -19,6 +19,25 @@
     "discoveredOn": "2026-12-16"
   },
   {
+    "colorPalette": [
+      "#E63D28",
+      "#A62716",
+      "#26221E"
+    ],
+    "commonName": "Scarlet Lily Beetle",
+    "family": "Chrysomelidae",
+    "habitat": "Native to Eurasia; found on lilies and fritillaries in gardens and introduced to parts of North America.",
+    "latinName": "Lilioceris lilii",
+    "order": "Coleoptera",
+    "rarity": "common",
+    "sizeKind": "body",
+    "sizeMm": 8,
+    "slug": "scarlet-lily-beetle",
+    "weirdFact": "Its larvae cover themselves with their own droppings, which can deter predators.",
+    "whyItsCool": "Its red wing covers and narrow red collar make the black head and legs stand out.",
+    "discoveredOn": "2026-12-12"
+  },
+  {
     "slug": "blue-morpho",
     "commonName": "Blue Morpho",
     "latinName": "Morpho menelaus",
