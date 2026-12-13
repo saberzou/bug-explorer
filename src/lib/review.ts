@@ -78,6 +78,7 @@ export interface QueuedBug {
   slug: string;
   date: string | null;
   title: string;
+  caveat: string | null;
   decision: Decision;
   bug: Bug | null;
   art: string;
@@ -89,6 +90,7 @@ interface PullSummary {
   number: number;
   title: string;
   html_url: string;
+  body?: string | null;
   head: { ref: string; sha: string; repo?: { full_name: string } };
   base: { ref: string };
   labels: { name: string }[];
@@ -192,6 +194,7 @@ export async function loadQueue(): Promise<QueuedBug[]> {
         sha,
         slug,
         title: p.title,
+        caveat: p.body?.split("\n").find(line => line.startsWith("Review caveat: "))?.slice(15, 255).trim() || null,
         date,
         decision: (packet && latestReceipt(packet, comments)?.decision) || decisionFrom(p.number, sha, p.labels.map((l) => l.name)),
         packet,
