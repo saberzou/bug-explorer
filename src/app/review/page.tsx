@@ -190,7 +190,7 @@ export default async function ReviewPage() {
   }
 
   // Read private draft data only after the existing session check.
-  const feedback = loadFeedbackDraft(process.env.GITHUB_REVIEW_TOKEN);
+  const feedback = loadFeedbackDraft(process.env.REVIEW_DRAFT_READ_TOKEN);
   let queue: QueuedBug[] = [];
   let error: string | null = null;
   try {
