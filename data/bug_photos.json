@@ -4422,5 +4422,33 @@
       "height": 1550,
       "localPath": "/bugs/photos/european-firebug/2.jpg"
     }
+  ],
+  "locust-borer": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/locust-borer/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Locust_Borer_-_Megacyllene_robiniae%2C_Julie_Metz_Wetlands%2C_Woodbridge%2C_Virginia.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Locust_Borer_-_Megacyllene_robiniae,_Julie_Metz_Wetlands,_Woodbridge,_Virginia.jpg",
+      "credit": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Locust Borer (reference photograph; resized for display)",
+      "fileTitle": "File:Locust Borer - Megacyllene robiniae, Julie Metz Wetlands, Woodbridge, Virginia.jpg",
+      "width": 960,
+      "height": 640,
+      "localPath": "/bugs/photos/locust-borer/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/locust-borer/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Locust_Borer_%28Megacyllene_robiniae%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Locust_Borer_(Megacyllene_robiniae).jpg",
+      "credit": "Cerambycidfreak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Locust Borer (reference photograph; resized for display)",
+      "fileTitle": "File:Locust Borer (Megacyllene robiniae).jpg",
+      "width": 960,
+      "height": 925,
+      "localPath": "/bugs/photos/locust-borer/2.jpg"
+    }
   ]
 }

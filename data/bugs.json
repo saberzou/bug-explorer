@@ -3000,5 +3000,24 @@
     "weirdFact": "Adults and nymphs can gather on the same tree trunk.",
     "whyItsCool": "Look for two black spots on bright red wings and a dark triangle between them.",
     "discoveredOn": "2026-12-11"
+  },
+  {
+    "colorPalette": [
+      "#D6B468",
+      "#A6593B",
+      "#25211F"
+    ],
+    "commonName": "Locust Borer",
+    "family": "Cerambycidae",
+    "habitat": "Black locust groves and sunny goldenrod patches in eastern North America.",
+    "latinName": "Megacyllene robiniae",
+    "order": "Coleoptera",
+    "rarity": "common",
+    "sizeKind": "body",
+    "sizeMm": 22,
+    "slug": "locust-borer",
+    "weirdFact": "Adults visit goldenrod flowers, but their larvae tunnel into black locust trees.",
+    "whyItsCool": "Look for a yellow W across the black wing covers and reddish legs.",
+    "discoveredOn": "2026-12-15"
   }
 ]
