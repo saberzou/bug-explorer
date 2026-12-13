@@ -1,6 +1,12 @@
 {
   "version": "gouache-v2-1",
   "bugs": {
+    "fiery-searcher": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 42158,
+      "sha": "898d7e203f9ab64260c02f46577f66eb29e4bb601a9d59f337e2436c5e2d4883"
+    },
     "achrioptera-manga": {
       "w": 1024,
       "h": 1024,

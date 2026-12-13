@@ -1,5 +1,24 @@
 [
   {
+    "slug": "fiery-searcher",
+    "commonName": "Fiery Searcher",
+    "latinName": "Calosoma scrutator",
+    "habitat": "Wooded areas in North America, including on trees and shrubs.",
+    "sizeMm": 30,
+    "sizeKind": "body",
+    "weirdFact": "It climbs trees and shrubs to hunt caterpillars.",
+    "whyItsCool": "Its green wing covers are finely grooved and edged in copper.",
+    "rarity": "uncommon",
+    "discoveredOn": "2026-12-17",
+    "order": "Coleoptera",
+    "family": "Carabidae",
+    "colorPalette": [
+      "#317347",
+      "#A8683C",
+      "#33263B"
+    ]
+  },
+  {
     "colorPalette": [
       "#E63D28",
       "#A62716",
