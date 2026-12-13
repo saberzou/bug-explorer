@@ -9,6 +9,7 @@ import {
   reviewConfigured,
   type QueuedBug,
 } from "@/lib/review";
+import { loadFeedbackDraft } from "@/lib/review-feedback";
 import { signIn, signOut } from "./actions";
 import { DecisionControls, DecisionProvider, StatusBadge } from "./decision";
 
@@ -188,6 +189,8 @@ export default async function ReviewPage() {
     );
   }
 
+  // Read private draft data only after the existing session check.
+  const feedback = loadFeedbackDraft(process.env.GITHUB_REVIEW_TOKEN);
   let queue: QueuedBug[] = [];
   let error: string | null = null;
   try {
@@ -195,6 +198,7 @@ export default async function ReviewPage() {
   } catch (e) {
     error = e instanceof Error ? e.message : "Couldn't reach GitHub";
   }
+  const draft = await feedback;
   const today = todayInShanghai();
   const waiting = queue.filter((q) => q.decision === "waiting" || q.decision === "updated").length;
 
@@ -207,7 +211,7 @@ export default async function ReviewPage() {
             {error
               ? error
               : queue.length === 0
-                ? "Nothing in the queue right now."
+                ? "Nothing is waiting for publication approval."
                 : waiting
                   ? `${waiting} of ${queue.length} queued bug${queue.length > 1 ? "s" : ""} waiting for you.`
                   : "All caught up."}
@@ -217,6 +221,17 @@ export default async function ReviewPage() {
           <button className={`${btn} text-zinc-500 hover:text-zinc-200`}>Sign out</button>
         </form>
       </header>
+      {draft.status === "draft" && (
+        <section aria-labelledby="latest-feedback-draft" className="overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-900/60">
+          <div className="space-y-2 p-6 sm:p-8">
+            <p className="text-sm font-semibold text-amber-200">Draft for feedback · Not scheduled</p>
+            <h2 id="latest-feedback-draft" className="font-serif text-3xl text-amber-100">{draft.draft.name}</h2>
+            <p className="text-sm text-zinc-400">Generated {dayLabel(draft.draft.date)}</p>
+            <p className="text-zinc-200">{draft.draft.note}</p>
+          </div>
+          <img src={draft.draft.image} alt={`Comparison board for ${draft.draft.name} showing the illustration and its credited reference photos`} className="block w-full" />
+        </section>
+      )}
       {queue.map((item) => (
         <Card key={item.pr} item={item} today={today} />
       ))}
