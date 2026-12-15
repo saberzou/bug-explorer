@@ -1,4 +1,32 @@
 {
+  "rainbow-grasshopper": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/rainbow-grasshopper/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rainbow_Grasshopper_%28Acrididae%2C_Dactylotum_bicolor%29_%2829452564473%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Grasshopper_(Acrididae,_Dactylotum_bicolor)_(29452564473).jpg",
+      "credit": "Alejandro Santillana / Insects Unlocked",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption": "Rainbow Grasshopper (reference photograph; resized)",
+      "fileTitle": "File:Rainbow Grasshopper (Acrididae, Dactylotum bicolor) (29452564473).jpg",
+      "width": 1280,
+      "height": 944,
+      "localPath": "/bugs/photos/rainbow-grasshopper/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/rainbow-grasshopper/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rainbow_Grasshopper_%28Dactylotum_bicolor%29_%2823306185175%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Grasshopper_(Dactylotum_bicolor)_(23306185175).jpg",
+      "credit": "Christopher Johnson / Insects Unlocked",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption": "Rainbow Grasshopper (reference photograph; resized)",
+      "fileTitle": "File:Rainbow Grasshopper (Dactylotum bicolor) (23306185175).jpg",
+      "width": 1280,
+      "height": 1031,
+      "localPath": "/bugs/photos/rainbow-grasshopper/2.jpg"
+    }
+  ],
   "scarlet-lily-beetle": [
     {
       "src": "https://bug-explorer.vercel.app/bugs/photos/scarlet-lily-beetle/1.jpg",

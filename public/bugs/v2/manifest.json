@@ -715,6 +715,12 @@
       "bytes": 40332,
       "sha": "190568a81139953e898fb4cd893367c5d960b80757816216d270dac004b16260"
     },
+    "rainbow-grasshopper": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 80112,
+      "sha": "4cea897bb2b01e692c5acbc7e12adaadfd0bbf39234d767418d564facb7871b4"
+    },
     "rainbow-scarab": {
       "w": 1024,
       "h": 1024,
