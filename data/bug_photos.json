@@ -1106,6 +1106,34 @@
       "localPath": "/bugs/photos/mantis-lacewing/2.jpg"
     }
   ],
+  "common-buckeye": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/common-buckeye/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Commonbuckeye.JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Commonbuckeye.JPG",
+      "credit": "Peter Craig",
+      "license": "Public domain by photographer",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Commonbuckeye.JPG#Licensing",
+      "caption": "Common Buckeye (reference photograph)",
+      "fileTitle": "File:Commonbuckeye.JPG",
+      "width": 300,
+      "height": 300,
+      "localPath": "/bugs/photos/common-buckeye/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/common-buckeye/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Junonia_coeniaPCCA20051015-1147B.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Junonia_coeniaPCCA20051015-1147B.jpg",
+      "credit": "Patrick Coin",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "caption": "Common Buckeye (reference photograph)",
+      "fileTitle": "File:Junonia coeniaPCCA20051015-1147B.jpg",
+      "width": 512,
+      "height": 370,
+      "localPath": "/bugs/photos/common-buckeye/2.jpg"
+    }
+  ],
   "mole-cricket": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Gryllotalpa_gryllotalpa_01.JPG/1280px-Gryllotalpa_gryllotalpa_01.JPG",
@@ -1834,16 +1862,16 @@
       "localPath": "/bugs/photos/sylphina-angel/1.jpg"
     },
     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Chorinea_sylphina.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Chorinea_sylphina.jpg",
-      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chorinea_sylphina.jpg",
-      "credit": "Mercedes Lisón Martín",
-      "license": "GPL",
-      "licenseUrl": "http://www.gnu.org/licenses/gpl.html",
-      "caption": "Chorinea sylphina",
-      "fileTitle": "File:Chorinea sylphina.jpg",
-      "width": 640,
-      "height": 480,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chorinea_sylphina_583775594.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chorinea_sylphina_583775594.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chorinea_sylphina_583775594.jpg",
+      "credit": "ecovore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "caption": "Chorinea sylphina in Peru (resized).",
+      "fileTitle": "File:Chorinea sylphina 583775594.jpg",
+      "width": 1202,
+      "height": 1280,
       "localPath": "/bugs/photos/sylphina-angel/2.jpg"
     }
   ],
@@ -3049,6 +3077,34 @@
       "width": 648,
       "height": 864,
       "localPath": "/bugs/photos/feather-legged-assassin-bug/2.jpg"
+    }
+  ],
+  "spotted-cucumber-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/spotted-cucumber-beetle/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Knapweed_-_Centaurea_species_and_Spotted_Cucumber_Beetle_-_Diabrotica_undecimpunctata%2C_Julie_Metz_Wetlands%2C_Woodbridge%2C_Virginia.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Knapweed_-_Centaurea_species_and_Spotted_Cucumber_Beetle_-_Diabrotica_undecimpunctata%2C_Julie_Metz_Wetlands%2C_Woodbridge%2C_Virginia.jpg",
+      "credit": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Spotted Cucumber Beetle (reference photograph)",
+      "fileTitle": "File:Knapweed - Centaurea species and Spotted Cucumber Beetle - Diabrotica undecimpunctata, Julie Metz Wetlands, Woodbridge, Virginia.jpg",
+      "width": 5184,
+      "height": 3456,
+      "localPath": "/bugs/photos/spotted-cucumber-beetle/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/spotted-cucumber-beetle/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Diabrotica_undecimpunctata_on_tomato_plant.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Diabrotica_undecimpunctata_on_tomato_plant.jpg",
+      "credit": "GTBacchus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Spotted Cucumber Beetle (reference photograph)",
+      "fileTitle": "File:Diabrotica undecimpunctata on tomato plant.jpg",
+      "width": 1600,
+      "height": 1200,
+      "localPath": "/bugs/photos/spotted-cucumber-beetle/2.jpg"
     }
   ],
   "giant-silkworm-moth-caterpillar": [
@@ -4393,6 +4449,34 @@
       "width": 2325,
       "height": 1550,
       "localPath": "/bugs/photos/european-firebug/2.jpg"
+    }
+  ],
+  "locust-borer": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/locust-borer/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Locust_Borer_-_Megacyllene_robiniae%2C_Julie_Metz_Wetlands%2C_Woodbridge%2C_Virginia.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Locust_Borer_-_Megacyllene_robiniae,_Julie_Metz_Wetlands,_Woodbridge,_Virginia.jpg",
+      "credit": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Locust Borer (reference photograph; resized for display)",
+      "fileTitle": "File:Locust Borer - Megacyllene robiniae, Julie Metz Wetlands, Woodbridge, Virginia.jpg",
+      "width": 960,
+      "height": 640,
+      "localPath": "/bugs/photos/locust-borer/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/locust-borer/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Locust_Borer_%28Megacyllene_robiniae%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Locust_Borer_(Megacyllene_robiniae).jpg",
+      "credit": "Cerambycidfreak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "caption": "Locust Borer (reference photograph; resized for display)",
+      "fileTitle": "File:Locust Borer (Megacyllene robiniae).jpg",
+      "width": 960,
+      "height": 925,
+      "localPath": "/bugs/photos/locust-borer/2.jpg"
     }
   ],
   "goldenrod-soldier-beetle": [

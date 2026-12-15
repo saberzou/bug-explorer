@@ -103,6 +103,12 @@
       "bytes": 54662,
       "sha": "60d72f634e21b448346dabf7c8673cb5207361a45ea474e30bbc2357b3b81567"
     },
+    "common-buckeye": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 86490,
+      "sha": "be0ac95812da6c9bcee96374de3c4e9f6a9dd3c16f4798e33f2c8e7b2c01022a"
+    },
     "common-earwig": {
       "w": 1024,
       "h": 1024,
@@ -787,6 +793,12 @@
       "bytes": 46836,
       "sha": "f97d295e24d2a5493b897100946092fa38a46e8e738e4470ae5c2cf6c180e264"
     },
+    "spotted-cucumber-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 56822,
+      "sha": "25207654efb13c3e94fbce9dab7c9d4771481aa406464454734e122b155aecbf"
+    },
     "spotted-lanternfly": {
       "w": 1024,
       "h": 1024,
@@ -942,6 +954,12 @@
       "h": 1024,
       "bytes": 52462,
       "sha": "5940157117b8a1d961dba73186424128cb65d761b83a500587eac468bc6e6c1a"
+    },
+    "locust-borer": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 85230,
+      "sha": "3fa27a97f52d20611adfd942e4b6e1975dca3de2829cf5c0b14c673c5220785c"
     },
     "goldenrod-soldier-beetle": {
       "w": 1024,

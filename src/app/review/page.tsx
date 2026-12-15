@@ -9,6 +9,7 @@ import {
   reviewConfigured,
   type QueuedBug,
 } from "@/lib/review";
+import { loadFeedbackDraft } from "@/lib/review-feedback";
 import { signIn, signOut } from "./actions";
 import { DecisionControls, DecisionProvider, StatusBadge } from "./decision";
 
@@ -89,6 +90,11 @@ function Card({ item, today }: { item: QueuedBug; today: string }) {
               <h2 className="font-serif text-3xl text-amber-100">{b.commonName}</h2>
               <p className="font-serif text-lg italic text-zinc-400">{b.latinName}</p>
             </header>
+            {item.caveat && (
+              <p className="rounded-xl bg-amber-950/55 px-4 py-3 text-sm text-amber-100">
+                <strong>Artwork note:</strong> {item.caveat}
+              </p>
+            )}
             <p className="flex flex-wrap gap-2 text-sm text-zinc-300">
               <span className="rounded-md bg-zinc-800 px-2 py-0.5">{b.rarity}</span>
               <span className="rounded-md bg-zinc-800 px-2 py-0.5">
@@ -188,6 +194,8 @@ export default async function ReviewPage() {
     );
   }
 
+  // Read private draft data only after the existing session check.
+  const feedback = loadFeedbackDraft(process.env.REVIEW_DRAFT_READ_TOKEN);
   let queue: QueuedBug[] = [];
   let error: string | null = null;
   try {
@@ -195,8 +203,13 @@ export default async function ReviewPage() {
   } catch (e) {
     error = e instanceof Error ? e.message : "Couldn't reach GitHub";
   }
+  const draft = await feedback;
   const today = todayInShanghai();
-  const waiting = queue.filter((q) => q.decision === "waiting" || q.decision === "updated").length;
+  const isWaiting = (q: QueuedBug) => q.decision === "waiting" || q.decision === "updated";
+  const waiting = queue.filter(isWaiting).length;
+  const ordered = [...queue].sort((a, b) => Number(isWaiting(b)) - Number(isWaiting(a)));
+  const showDraft = draft.status === "draft" &&
+    !queue.some(item => item.bug?.commonName.toLowerCase() === draft.draft.name.toLowerCase());
 
   return (
     <Shell>
@@ -207,7 +220,7 @@ export default async function ReviewPage() {
             {error
               ? error
               : queue.length === 0
-                ? "Nothing in the queue right now."
+                ? "Nothing is waiting for publication approval."
                 : waiting
                   ? `${waiting} of ${queue.length} queued bug${queue.length > 1 ? "s" : ""} waiting for you.`
                   : "All caught up."}
@@ -217,9 +230,20 @@ export default async function ReviewPage() {
           <button className={`${btn} text-zinc-500 hover:text-zinc-200`}>Sign out</button>
         </form>
       </header>
-      {queue.map((item) => (
+      {ordered.map((item) => (
         <Card key={item.pr} item={item} today={today} />
       ))}
+      {showDraft && draft.status === "draft" && (
+        <section aria-labelledby="latest-feedback-draft" className="overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-900/60">
+          <div className="space-y-2 p-6 sm:p-8">
+            <p className="text-sm font-semibold text-amber-200">Draft for feedback · Not scheduled</p>
+            <h2 id="latest-feedback-draft" className="font-serif text-3xl text-amber-100">{draft.draft.name}</h2>
+            <p className="text-sm text-zinc-400">Generated {dayLabel(draft.draft.date)}</p>
+            <p className="text-zinc-200">{draft.draft.note}</p>
+          </div>
+          <img src={draft.draft.image} alt={`Comparison board for ${draft.draft.name} showing the illustration and its credited reference photos`} className="block w-full" />
+        </section>
+      )}
       <p className="text-sm text-zinc-500">
         The daily job checks the queue around 7:00 a.m. China time. Approve applies only to this artwork and its reference photos. If they change, review the new version.
       </p>

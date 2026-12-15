@@ -127,7 +127,7 @@ export function DecisionControls({
             onToggle={(e) => setRejectOpen(e.currentTarget.open)}
             className="rounded-2xl bg-zinc-800/70 p-4 [&_summary::-webkit-details-marker]:hidden"
           >
-            <summary className="cursor-pointer list-none font-semibold text-rose-300">Reject…</summary>
+            <summary className="cursor-pointer list-none font-semibold text-rose-300">Request changes</summary>
             <form action={act("needs-fix", reject, clearDraft)} className="mt-3 flex flex-col gap-3">
               {hidden}
               <div className="flex flex-wrap gap-2">
@@ -155,11 +155,11 @@ export function DecisionControls({
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
                 rows={3}
-                placeholder="What should change? (optional)"
+                placeholder="What should the next illustration change?"
                 className="w-full rounded-xl border border-zinc-700 bg-zinc-900 p-3 text-base text-zinc-100"
               />
               <Submit className="border border-rose-400 text-rose-200 hover:bg-rose-950 sm:w-fit">
-                Reject and send feedback
+                Send revision request
               </Submit>
             </form>
           </details>
@@ -168,7 +168,7 @@ export function DecisionControls({
         <form action={act("waiting", undo)} className="flex flex-wrap items-center gap-3">
           {hidden}
           <span className={decision === "approved" ? "font-semibold text-emerald-300" : "font-semibold text-rose-300"}>
-            {decision === "approved" ? approvedText : "Feedback posted on the pull request"}
+            {decision === "approved" ? approvedText : "Revision requested. You’ll review the next version."}
           </span>
           <Submit className="text-zinc-400 hover:text-zinc-100">Undo</Submit>
         </form>
