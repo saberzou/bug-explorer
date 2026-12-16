@@ -1,32 +1,4 @@
 {
-  "rainbow-grasshopper": [
-    {
-      "src": "https://bug-explorer.vercel.app/bugs/photos/rainbow-grasshopper/1.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rainbow_Grasshopper_%28Acrididae%2C_Dactylotum_bicolor%29_%2829452564473%29.jpg",
-      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Grasshopper_(Acrididae,_Dactylotum_bicolor)_(29452564473).jpg",
-      "credit": "Alejandro Santillana / Insects Unlocked",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "caption": "Rainbow Grasshopper (reference photograph; resized)",
-      "fileTitle": "File:Rainbow Grasshopper (Acrididae, Dactylotum bicolor) (29452564473).jpg",
-      "width": 1280,
-      "height": 944,
-      "localPath": "/bugs/photos/rainbow-grasshopper/1.jpg"
-    },
-    {
-      "src": "https://bug-explorer.vercel.app/bugs/photos/rainbow-grasshopper/2.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rainbow_Grasshopper_%28Dactylotum_bicolor%29_%2823306185175%29.jpg",
-      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Grasshopper_(Dactylotum_bicolor)_(23306185175).jpg",
-      "credit": "Christopher Johnson / Insects Unlocked",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "caption": "Rainbow Grasshopper (reference photograph; resized)",
-      "fileTitle": "File:Rainbow Grasshopper (Dactylotum bicolor) (23306185175).jpg",
-      "width": 1280,
-      "height": 1031,
-      "localPath": "/bugs/photos/rainbow-grasshopper/2.jpg"
-    }
-  ],
   "scarlet-lily-beetle": [
     {
       "src": "https://bug-explorer.vercel.app/bugs/photos/scarlet-lily-beetle/1.jpg",
@@ -1901,6 +1873,34 @@
       "width": 1202,
       "height": 1280,
       "localPath": "/bugs/photos/sylphina-angel/2.jpg"
+    }
+  ],
+  "rainbow-grasshopper": [
+    {
+      "caption": "Rainbow Grasshopper (reference photograph; resized)",
+      "credit": "Alejandro Santillana / Insects Unlocked",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Grasshopper_(Acrididae,_Dactylotum_bicolor)_(29452564473).jpg",
+      "fileTitle": "File:Rainbow Grasshopper (Acrididae, Dactylotum bicolor) (29452564473).jpg",
+      "height": 944,
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "localPath": "/bugs/photos/rainbow-grasshopper/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rainbow_Grasshopper_%28Acrididae%2C_Dactylotum_bicolor%29_%2829452564473%29.jpg",
+      "src": "https://bug-explorer.vercel.app/bugs/photos/rainbow-grasshopper/1.jpg",
+      "width": 1280
+    },
+    {
+      "caption": "Rainbow Grasshopper (reference photograph; resized)",
+      "credit": "Christopher Johnson / Insects Unlocked",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Grasshopper_(Dactylotum_bicolor)_(23306185175).jpg",
+      "fileTitle": "File:Rainbow Grasshopper (Dactylotum bicolor) (23306185175).jpg",
+      "height": 1031,
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "localPath": "/bugs/photos/rainbow-grasshopper/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rainbow_Grasshopper_%28Dactylotum_bicolor%29_%2823306185175%29.jpg",
+      "src": "https://bug-explorer.vercel.app/bugs/photos/rainbow-grasshopper/2.jpg",
+      "width": 1280
     }
   ],
   "common-earwig": [
@@ -4505,6 +4505,34 @@
       "width": 960,
       "height": 925,
       "localPath": "/bugs/photos/locust-borer/2.jpg"
+    }
+  ],
+  "goldenrod-soldier-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/goldenrod-soldier-beetle/1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Goldenrod_Soldier_Beetle_%28Chauliognathus_pensylvanicus%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Goldenrod_Soldier_Beetle_(Chauliognathus_pensylvanicus).jpg",
+      "credit": "Wildreturn",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Goldenrod Soldier Beetle (reference photograph; resized)",
+      "fileTitle": "File:Goldenrod Soldier Beetle (Chauliognathus pensylvanicus).jpg",
+      "width": 1280,
+      "height": 1226,
+      "localPath": "/bugs/photos/goldenrod-soldier-beetle/1.jpg"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/goldenrod-soldier-beetle/2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Goldenrod_Soldier_Beetle%2C_Chauliognathus_pensylvanicus_%2830874424778%29.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Goldenrod_Soldier_Beetle,_Chauliognathus_pensylvanicus_(30874424778).jpg",
+      "credit": "Andy Reago & Chrissy McClarren",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "caption": "Goldenrod Soldier Beetle (reference photograph; resized)",
+      "fileTitle": "File:Goldenrod Soldier Beetle, Chauliognathus pensylvanicus (30874424778).jpg",
+      "width": 1154,
+      "height": 1280,
+      "localPath": "/bugs/photos/goldenrod-soldier-beetle/2.jpg"
     }
   ]
 }

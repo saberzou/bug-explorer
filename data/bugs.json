@@ -1273,6 +1273,25 @@
     ]
   },
   {
+    "colorPalette": [
+      "#DFB558",
+      "#BF492D",
+      "#292624"
+    ],
+    "commonName": "Rainbow Grasshopper",
+    "discoveredOn": "2026-12-18",
+    "family": "Acrididae",
+    "habitat": "Found in open areas with short, sparse vegetation, including dry prairies.",
+    "latinName": "Dactylotum bicolor",
+    "order": "Orthoptera",
+    "rarity": "common",
+    "sizeKind": "body",
+    "sizeMm": 29,
+    "slug": "rainbow-grasshopper",
+    "weirdFact": "The grasshopper’s bright bands warn predators that it is not a good meal.",
+    "whyItsCool": "Look for black and yellow stripes, orange accents, and thick hind legs. Its wings are tiny."
+  },
+  {
     "slug": "giraffe-weevil",
     "commonName": "Giraffe Weevil",
     "latinName": "Trachelophorus giraffa",
@@ -3041,21 +3060,21 @@
   },
   {
     "colorPalette": [
-      "#DFB558",
-      "#BF492D",
+      "#D7A547",
+      "#B5772C",
       "#292624"
     ],
-    "commonName": "Rainbow Grasshopper",
-    "family": "Acrididae",
-    "habitat": "Found in open areas with short, sparse vegetation, including dry prairies.",
-    "latinName": "Dactylotum bicolor",
-    "order": "Orthoptera",
+    "commonName": "Goldenrod Soldier Beetle",
+    "family": "Cantharidae",
+    "habitat": "Found on late-summer flowers, especially goldenrod, in meadows, fields, and gardens in eastern North America.",
+    "latinName": "Chauliognathus pensylvanicus",
+    "order": "Coleoptera",
     "rarity": "common",
     "sizeKind": "body",
-    "sizeMm": 29,
-    "slug": "rainbow-grasshopper",
-    "weirdFact": "The grasshopper’s bright bands warn predators that it is not a good meal.",
-    "whyItsCool": "Look for black and yellow stripes, orange accents, and thick hind legs. Its wings are tiny.",
-    "discoveredOn": "2026-12-18"
+    "sizeMm": 15,
+    "slug": "goldenrod-soldier-beetle",
+    "weirdFact": "Adults can pollinate the flowers they visit for food.",
+    "whyItsCool": "Look for one dark patch behind the head and an elongated dark spot near the tip of each golden wing cover.",
+    "discoveredOn": "2026-12-16"
   }
 ]
