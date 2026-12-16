@@ -451,6 +451,12 @@
       "bytes": 38402,
       "sha": "27aae113950744ae44558156da1abb25c046b9ec303057c812342cbe39f16d9e"
     },
+    "dogbane-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 97772,
+      "sha": "220850efd6739b620fe5921615cb6cfe8b15fc643482cd1711c9ce08767cfbf5"
+    },
     "honey-bee": {
       "w": 1024,
       "h": 1024,

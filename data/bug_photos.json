@@ -2099,6 +2099,34 @@
       "localPath": "/bugs/photos/trilobite-beetle/2.jpg"
     }
   ],
+  "dogbane-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/dogbane-beetle/1.jpg",
+      "localPath": "/bugs/photos/dogbane-beetle/1.jpg",
+      "width": 1280,
+      "height": 853,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Chrysochus_auratus.jpg",
+      "credit": "USGS Native Bee Inventory and Monitoring Laboratory",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chrysochus_auratus.jpg",
+      "fileTitle": "File:Chrysochus auratus.jpg",
+      "caption": "Dogbane Beetle (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/dogbane-beetle/2.jpg",
+      "localPath": "/bugs/photos/dogbane-beetle/2.jpg",
+      "width": 1280,
+      "height": 853,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Adult_Dogbane_Leaf_Beetle_%28Chrysochus_auratus%29.jpg",
+      "credit": "Tyler Savitski",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Adult_Dogbane_Leaf_Beetle_(Chrysochus_auratus).jpg",
+      "fileTitle": "File:Adult Dogbane Leaf Beetle (Chrysochus auratus).jpg",
+      "caption": "Dogbane Beetle (reference photograph, resized for display)"
+    }
+  ],
   "common-scorpionfly": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/EL_foto%2C_Eimar_Kull_-_PILT6045_Panorpa_communis.jpg/1280px-EL_foto%2C_Eimar_Kull_-_PILT6045_Panorpa_communis.jpg",
