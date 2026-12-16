@@ -2071,6 +2071,34 @@
       "localPath": "/bugs/photos/meadow-froghopper/2.jpg"
     }
   ],
+  "red-admiral": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/red-admiral/1.jpg",
+      "localPath": "/bugs/photos/red-admiral/1.jpg",
+      "width": 1280,
+      "height": 851,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Red_admiral_%28Vanessa_atalanta%29_dorsal.jpg",
+      "credit": "Anne Toal",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Red_admiral_(Vanessa_atalanta)_dorsal.jpg",
+      "fileTitle": "File:Red admiral (Vanessa atalanta) dorsal.jpg",
+      "caption": "Red Admiral (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/red-admiral/2.jpg",
+      "localPath": "/bugs/photos/red-admiral/2.jpg",
+      "width": 1280,
+      "height": 853,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Red_admiral_butterfly_%28Vanessa_atalanta%29.jpg",
+      "credit": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Red_admiral_butterfly_(Vanessa_atalanta).jpg",
+      "fileTitle": "File:Red admiral butterfly (Vanessa atalanta).jpg",
+      "caption": "Red Admiral (reference photograph, resized for display)"
+    }
+  ],
   "trilobite-beetle": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Platerodrilus_sp_Trilobitk%C3%A4fer.jpg/1280px-Platerodrilus_sp_Trilobitk%C3%A4fer.jpg",
