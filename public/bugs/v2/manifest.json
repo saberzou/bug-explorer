@@ -409,6 +409,12 @@
       "bytes": 49452,
       "sha": "782e57fa365cc862c3a31b76ff7b8a7a7988e209708e439795fa88a9987f2257"
     },
+    "rainbow-grasshopper": {
+      "bytes": 80112,
+      "h": 1024,
+      "sha": "4cea897bb2b01e692c5acbc7e12adaadfd0bbf39234d767418d564facb7871b4",
+      "w": 1024
+    },
     "green-tiger-beetle": {
       "w": 1024,
       "h": 1024,
