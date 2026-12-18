@@ -195,6 +195,34 @@
       "localPath": "/bugs/photos/european-hornet/2.jpg"
     }
   ],
+  "six-spotted-tiger-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/six-spotted-tiger-beetle/1.jpg",
+      "localPath": "/bugs/photos/six-spotted-tiger-beetle/1.jpg",
+      "width": 1272,
+      "height": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cicindela_sexguttata_P1180111b.jpg",
+      "credit": "Robert Webster",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cicindela_sexguttata_P1180111b.jpg",
+      "fileTitle": "File:Cicindela sexguttata P1180111b.jpg",
+      "caption": "Six-Spotted Tiger Beetle (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/six-spotted-tiger-beetle/2.jpg",
+      "localPath": "/bugs/photos/six-spotted-tiger-beetle/2.jpg",
+      "width": 1280,
+      "height": 853,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Six-spotted_Tiger_Beetle_-_Cicindela_sexguttata%2C_Meadowood_SRMA%2C_Mason_Neck%2C_Virginia.jpg",
+      "credit": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Six-spotted_Tiger_Beetle_-_Cicindela_sexguttata,_Meadowood_SRMA,_Mason_Neck,_Virginia.jpg",
+      "fileTitle": "File:Six-spotted Tiger Beetle - Cicindela sexguttata, Meadowood SRMA, Mason Neck, Virginia.jpg",
+      "caption": "Six-Spotted Tiger Beetle (reference photograph, resized for display)"
+    }
+  ],
   "rosy-maple-moth": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Dryocampa_rubicunda_1.jpg/1280px-Dryocampa_rubicunda_1.jpg",
