@@ -1444,6 +1444,25 @@
     ]
   },
   {
+    "slug": "red-admiral",
+    "commonName": "Red Admiral",
+    "latinName": "Vanessa atalanta",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "rarity": "common",
+    "habitat": "Open woods, gardens and wetland edges across much of North America.",
+    "sizeKind": "wingspan",
+    "sizeMm": 65,
+    "colorPalette": [
+      "#EE5524",
+      "#342828",
+      "#F3E6CD"
+    ],
+    "weirdFact": "Adults sip tree sap and juice from fermenting fruit as well as flower nectar.",
+    "whyItsCool": "A bright band cuts across each dark forewing, with a scattering of white spots near the tip.",
+    "discoveredOn": "2026-12-19"
+  },
+  {
     "slug": "leafcutter-ant",
     "commonName": "Leafcutter Ant",
     "latinName": "Atta cephalotes",

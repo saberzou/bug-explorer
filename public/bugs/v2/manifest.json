@@ -457,6 +457,12 @@
       "bytes": 40518,
       "sha": "e02cb16500ec3948151761748754354a6ee7fe7189784108d16b95f2d7da554a"
     },
+    "red-admiral": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 72704,
+      "sha": "592f20c3c83ecb6b2c12152092142b902e486d9f3b5e296161c2d3d53f1ba97b"
+    },
     "hieroglyphic-moth": {
       "w": 1024,
       "h": 1024,
