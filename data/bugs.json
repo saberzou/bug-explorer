@@ -1482,6 +1482,25 @@
     ]
   },
   {
+    "slug": "dogbane-beetle",
+    "commonName": "Dogbane Beetle",
+    "latinName": "Chrysochus auratus",
+    "habitat": "Fields, roadsides, and other open areas with dogbane across eastern and central North America.",
+    "sizeMm": 10,
+    "sizeKind": "body",
+    "weirdFact": "Adults chew dogbane leaves, while larvae feed underground on the roots.",
+    "whyItsCool": "Tilt your view and the wing covers shift from green and gold to copper.",
+    "rarity": "common",
+    "order": "Coleoptera",
+    "family": "Chrysomelidae",
+    "colorPalette": [
+      "#2F645E",
+      "#9C9A36",
+      "#B45B34"
+    ],
+    "discoveredOn": "2026-12-20"
+  },
+  {
     "slug": "weaver-ant",
     "commonName": "Weaver Ant",
     "latinName": "Oecophylla smaragdina",
