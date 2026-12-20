@@ -171,6 +171,25 @@
     ]
   },
   {
+    "slug": "red-headed-cardinal-beetle",
+    "commonName": "Red-headed Cardinal Beetle",
+    "latinName": "Pyrochroa serraticornis",
+    "habitat": "Woodland edges, hedgerows and gardens in Europe.",
+    "sizeMm": 14,
+    "sizeKind": "body",
+    "weirdFact": "The red head distinguishes it from the similar black-headed cardinal beetle.",
+    "whyItsCool": "A bright red head and wing covers sit between black saw-edged antennae and slender black legs.",
+    "rarity": "uncommon",
+    "order": "Coleoptera",
+    "family": "Pyrochroidae",
+    "colorPalette": [
+      "#B9442C",
+      "#E16B44",
+      "#262624"
+    ],
+    "discoveredOn": "2026-12-24"
+  },
+  {
     "slug": "glasswing-butterfly",
     "commonName": "Glasswing Butterfly",
     "latinName": "Greta oto",

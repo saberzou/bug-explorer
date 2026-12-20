@@ -251,6 +251,34 @@
       "localPath": "/bugs/photos/orchid-mantis/2.jpg"
     }
   ],
+  "red-headed-cardinal-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/red-headed-cardinal-beetle/1.jpg",
+      "localPath": "/bugs/photos/red-headed-cardinal-beetle/1.jpg",
+      "width": 1280,
+      "height": 927,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pyrochroa_serraticornis_RF.jpg",
+      "credit": "Robert Flogaus-Faust",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pyrochroa_serraticornis_RF.jpg",
+      "fileTitle": "File:Pyrochroa serraticornis RF.jpg",
+      "caption": "Red-headed Cardinal Beetle (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/red-headed-cardinal-beetle/2.jpg",
+      "localPath": "/bugs/photos/red-headed-cardinal-beetle/2.jpg",
+      "width": 982,
+      "height": 655,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Pyrochroa_serraticornis_132150991.jpg",
+      "credit": "Joe Carmichael",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pyrochroa_serraticornis_132150991.jpg",
+      "fileTitle": "File:Pyrochroa serraticornis 132150991.jpg",
+      "caption": "Red-headed Cardinal Beetle (reference photograph, resized for display)"
+    }
+  ],
   "eastern-tiger-swallowtail": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Eastern_Tiger_Swallowtail_%28Papilio_glaucus%29_%2837367780210%29.jpg/1280px-Eastern_Tiger_Swallowtail_%28Papilio_glaucus%29_%2837367780210%29.jpg",
