@@ -1903,6 +1903,34 @@
       "localPath": "/bugs/photos/sylphina-angel/2.jpg"
     }
   ],
+  "garden-tiger-moth": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/garden-tiger-moth/1.jpg",
+      "localPath": "/bugs/photos/garden-tiger-moth/1.jpg",
+      "width": 1280,
+      "height": 857,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Garden_Tiger_Moth.JPG",
+      "credit": "Temple of Mara",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Garden_Tiger_Moth.JPG",
+      "fileTitle": "File:Garden Tiger Moth.JPG",
+      "caption": "Garden Tiger Moth (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/garden-tiger-moth/2.jpg",
+      "localPath": "/bugs/photos/garden-tiger-moth/2.jpg",
+      "width": 1280,
+      "height": 854,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Arctia_caja%2C_Lodz%28Poland%2901%28js%29.jpg",
+      "credit": "Jerzy Strzelecki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Arctia_caja,_Lodz(Poland)01(js).jpg",
+      "fileTitle": "File:Arctia caja, Lodz(Poland)01(js).jpg",
+      "caption": "Garden Tiger Moth (reference photograph, resized for display)"
+    }
+  ],
   "rainbow-grasshopper": [
     {
       "caption": "Rainbow Grasshopper (reference photograph; resized)",

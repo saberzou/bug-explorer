@@ -1292,6 +1292,25 @@
     ]
   },
   {
+    "slug": "garden-tiger-moth",
+    "commonName": "Garden Tiger Moth",
+    "latinName": "Arctia caja",
+    "habitat": "Meadows, dunes, woodland edges, hedgerows and gardens.",
+    "sizeMm": 64,
+    "sizeKind": "wingspan",
+    "weirdFact": "The bright orange hindwings normally sit beneath the chocolate-and-cream forewings.",
+    "whyItsCool": "The cream bands cross the forewings like a broken lattice. Below them, blue-black spots stand out on orange.",
+    "rarity": "uncommon",
+    "order": "Lepidoptera",
+    "family": "Erebidae",
+    "colorPalette": [
+      "#4F3327",
+      "#F2E1C3",
+      "#E67542"
+    ],
+    "discoveredOn": "2026-12-21"
+  },
+  {
     "colorPalette": [
       "#DFB558",
       "#BF492D",
