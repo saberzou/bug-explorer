@@ -433,6 +433,12 @@
       "bytes": 45158,
       "sha": "f29a62c5a8b39b119b3db25bc3d98db98e9830527ca6e8821061132888cff40d"
     },
+    "lime-swallowtail": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 104444,
+      "sha": "3b71c53f2b19922ca1fe870f1f428776c714075435afe10a978852feeb3c9f7e"
+    },
     "harlequin-beetle": {
       "w": 1024,
       "h": 1024,

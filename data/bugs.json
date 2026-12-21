@@ -1368,6 +1368,25 @@
     ]
   },
   {
+    "slug": "lime-swallowtail",
+    "commonName": "Lime Swallowtail",
+    "latinName": "Papilio demoleus",
+    "habitat": "Open gardens, scrub and citrus groves across much of southern Asia; introduced elsewhere.",
+    "sizeKind": "wingspan",
+    "sizeMm": 90,
+    "weirdFact": "Unlike many swallowtails, this species has no tails on its hindwings.",
+    "whyItsCool": "Cream spots break up the dark wings like a checkerboard, and small orange marks sit near the inner edge of the hindwings.",
+    "rarity": "common",
+    "order": "Lepidoptera",
+    "family": "Papilionidae",
+    "colorPalette": [
+      "#332D29",
+      "#F3DEA4",
+      "#C65C31"
+    ],
+    "discoveredOn": "2026-12-25"
+  },
+  {
     "slug": "meadow-froghopper",
     "commonName": "Meadow Froghopper",
     "latinName": "Philaenus spumarius",
