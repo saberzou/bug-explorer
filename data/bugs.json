@@ -133,6 +133,25 @@
     ]
   },
   {
+    "slug": "six-spotted-tiger-beetle",
+    "commonName": "Six-Spotted Tiger Beetle",
+    "latinName": "Cicindela sexguttata",
+    "habitat": "Sunlit paths and openings in and near eastern North American woodlands.",
+    "sizeKind": "body",
+    "sizeMm": 13,
+    "weirdFact": "Adults dart along sunny forest trails in short bursts as they hunt.",
+    "whyItsCool": "The wing covers flash green or blue as the light shifts. Some adults have six pale spots; others have fewer or none.",
+    "rarity": "common",
+    "order": "Coleoptera",
+    "family": "Carabidae",
+    "colorPalette": [
+      "#27946D",
+      "#226D61",
+      "#EEE6BB"
+    ],
+    "discoveredOn": "2026-12-22"
+  },
+  {
     "slug": "helmeted-treehopper",
     "commonName": "Helmeted Treehopper",
     "latinName": "Cyphonia clavata",
