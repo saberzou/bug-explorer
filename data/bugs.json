@@ -1273,6 +1273,25 @@
     ]
   },
   {
+    "slug": "mourning-cloak",
+    "commonName": "Mourning Cloak",
+    "latinName": "Nymphalis antiopa",
+    "habitat": "Woodlands, parks and stream banks with willows, especially in North America and Eurasia.",
+    "sizeKind": "wingspan",
+    "sizeMm": 76,
+    "weirdFact": "It spends the winter as an adult butterfly and can fly again just after the snow melts.",
+    "whyItsCool": "A row of powder-blue spots runs just inside the pale yellow fringe of its dark wings.",
+    "rarity": "uncommon",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "colorPalette": [
+      "#602E2B",
+      "#F3D587",
+      "#82ABD9"
+    ],
+    "discoveredOn": "2026-12-26"
+  },
+  {
     "slug": "lantern-bug",
     "commonName": "Lantern Bug",
     "latinName": "Pyrops candelaria",
