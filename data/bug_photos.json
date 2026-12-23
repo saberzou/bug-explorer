@@ -251,6 +251,34 @@
       "localPath": "/bugs/photos/rosy-maple-moth/2.jpg"
     }
   ],
+  "emerald-tip-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/emerald-tip-beetle/1.jpg",
+      "localPath": "/bugs/photos/emerald-tip-beetle/1.jpg",
+      "width": 1280,
+      "height": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Christmas_beetle_dorsal_view.jpg",
+      "credit": "S.S.Nimbus",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Christmas_beetle_dorsal_view.jpg",
+      "fileTitle": "File:Christmas beetle dorsal view.jpg",
+      "caption": "Emerald Tip Beetle (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/emerald-tip-beetle/2.jpg",
+      "localPath": "/bugs/photos/emerald-tip-beetle/2.jpg",
+      "width": 1280,
+      "height": 968,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Anoplognathus_brunnipennis_252640148.jpg",
+      "credit": "tjeales",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Anoplognathus_brunnipennis_252640148.jpg",
+      "fileTitle": "File:Anoplognathus brunnipennis 252640148.jpg",
+      "caption": "Emerald Tip Beetle (reference photograph, resized for display)"
+    }
+  ],
   "orchid-mantis": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Hymenopus_coronatus_Mante_orchid%C3%A9e_GLAM_MHNL_00.jpg/1280px-Hymenopus_coronatus_Mante_orchid%C3%A9e_GLAM_MHNL_00.jpg",

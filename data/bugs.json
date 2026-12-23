@@ -171,6 +171,25 @@
     ]
   },
   {
+    "slug": "emerald-tip-beetle",
+    "commonName": "Emerald Tip Beetle",
+    "latinName": "Anoplognathus brunnipennis",
+    "habitat": "Open forests and woodlands of eastern Australia.",
+    "sizeMm": 22,
+    "sizeKind": "body",
+    "weirdFact": "The exposed tip of its abdomen is emerald green against its brown wing covers.",
+    "whyItsCool": "Its name points to the small flash of green just beyond its wings.",
+    "rarity": "uncommon",
+    "order": "Coleoptera",
+    "family": "Scarabaeidae",
+    "colorPalette": [
+      "#B38142",
+      "#855231",
+      "#367250"
+    ],
+    "discoveredOn": "2026-12-23"
+  },
+  {
     "slug": "hercules-beetle",
     "commonName": "Hercules Beetle",
     "latinName": "Dynastes hercules",

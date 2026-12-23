@@ -55,6 +55,12 @@
       "bytes": 65358,
       "sha": "edcaa174dfb8bd6c23fa7172b9843538b8d64cdff15faea7102f38085f6230d8"
     },
+    "emerald-tip-beetle": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 112852,
+      "sha": "dd9114725452c00434b04a29d719bd854c91d1797689141fb26bc66dc7edf20f"
+    },
     "bee-fly": {
       "w": 1024,
       "h": 1024,
