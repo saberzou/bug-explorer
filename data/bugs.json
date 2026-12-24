@@ -2945,6 +2945,25 @@
     ]
   },
   {
+    "slug": "two-spot-ladybird",
+    "commonName": "Two-spot Ladybird",
+    "latinName": "Adalia bipunctata",
+    "habitat": "Parks, gardens and woodland edges where aphids gather on plants.",
+    "sizeKind": "body",
+    "sizeMm": 5,
+    "weirdFact": "Both the young larvae and the adults hunt aphids.",
+    "whyItsCool": "Some have red spots on black wing covers, the reverse of the pattern shown here.",
+    "order": "Coleoptera",
+    "family": "Coccinellidae",
+    "rarity": "common",
+    "colorPalette": [
+      "#DE3827",
+      "#242329",
+      "#FCEBC8"
+    ],
+    "discoveredOn": "2026-12-27"
+  },
+  {
     "slug": "golden-egg-bug",
     "commonName": "Golden Egg Bug",
     "latinName": "Phyllomorpha laciniata",

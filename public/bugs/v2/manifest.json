@@ -931,6 +931,12 @@
       "bytes": 38028,
       "sha": "2d79a89dcf3a51a0ba8062f6d41627b54bc6cde4f8beefd5d15c91a0806f70fa"
     },
+    "two-spot-ladybird": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 58578,
+      "sha": "c3e7a84a04b329470335432ec3cd1d755f191d656831b3972a1db7117d8cd207"
+    },
     "vampire-moth": {
       "w": 1024,
       "h": 1024,
