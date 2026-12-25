@@ -2099,6 +2099,34 @@
       "localPath": "/bugs/photos/hickory-horned-devil/2.jpg"
     }
   ],
+  "lime-swallowtail": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/lime-swallowtail/1.jpg",
+      "localPath": "/bugs/photos/lime-swallowtail/1.jpg",
+      "width": 1280,
+      "height": 838,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Open_wing_basking_position_of_Papilio_demoleus_Linnaeus%2C_1758_-_Lime_Swallowtail.jpg",
+      "credit": "BinoyShee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Open_wing_basking_position_of_Papilio_demoleus_Linnaeus,_1758_-_Lime_Swallowtail.jpg",
+      "fileTitle": "File:Open wing basking position of Papilio demoleus Linnaeus, 1758 - Lime Swallowtail.jpg",
+      "caption": "Lime Swallowtail (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/lime-swallowtail/2.jpg",
+      "localPath": "/bugs/photos/lime-swallowtail/2.jpg",
+      "width": 1280,
+      "height": 720,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Papilio_Demoleus_Dorsal_View.jpg",
+      "credit": "Sankar 1995",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Papilio_Demoleus_Dorsal_View.jpg",
+      "fileTitle": "File:Papilio Demoleus Dorsal View.jpg",
+      "caption": "Lime Swallowtail (reference photograph, resized for display)"
+    }
+  ],
   "helicopter-damselfly": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Iz_-_Megaloprepus_caerulatus_-_1.jpg/1280px-Iz_-_Megaloprepus_caerulatus_-_1.jpg",
