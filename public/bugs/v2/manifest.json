@@ -859,6 +859,12 @@
       "bytes": 41292,
       "sha": "fa8e5175fb1aabbd4b1ec2e3bbae75f6b5bce7a9f6441ffec73d35e5574c564d"
     },
+    "common-brimstone": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 79662,
+      "sha": "1bd0324737da9a10a2913b849df1b0ca05dcec1545ca17f95fba9e48bf521d3c"
+    },
     "springtail": {
       "w": 1024,
       "h": 1024,

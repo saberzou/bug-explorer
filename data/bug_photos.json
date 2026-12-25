@@ -4003,6 +4003,34 @@
       "localPath": "/bugs/photos/tanzanian-tailless-whip-scorpion/2.jpg"
     }
   ],
+  "common-brimstone": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/common-brimstone/1.jpg",
+      "localPath": "/bugs/photos/common-brimstone/1.jpg",
+      "width": 1000,
+      "height": 667,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Common_brimstone_butterfly_%28Gonepteryx_rhamni%29_male_in_flight.jpg",
+      "credit": "Charles J. Sharp / Sharp Photography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Common_brimstone_butterfly_(Gonepteryx_rhamni)_male_in_flight.jpg",
+      "fileTitle": "File:Common brimstone butterfly (Gonepteryx rhamni) male in flight.jpg",
+      "caption": "Common Brimstone (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/common-brimstone/2.jpg",
+      "localPath": "/bugs/photos/common-brimstone/2.jpg",
+      "width": 1000,
+      "height": 747,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%27Gonepteryx_rhamni%27_2_male.JPG",
+      "credit": "Dumi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%27Gonepteryx_rhamni%27_2_male.JPG",
+      "fileTitle": "File:'Gonepteryx rhamni' 2 male.JPG",
+      "caption": "Common Brimstone (reference photograph, resized for display)"
+    }
+  ],
   "madagascar-hissing-cockroach": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Gromphadorhina_portentosa_%28outside%29.jpg/1280px-Gromphadorhina_portentosa_%28outside%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
