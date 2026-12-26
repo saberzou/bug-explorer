@@ -1903,6 +1903,34 @@
       "localPath": "/bugs/photos/queen-alexandras-birdwing/2.jpg"
     }
   ],
+  "mourning-cloak": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/mourning-cloak/1.jpg",
+      "localPath": "/bugs/photos/mourning-cloak/1.jpg",
+      "width": 1000,
+      "height": 758,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nymphalis_antiopa_MHNT_CUT_2013_3_13_Tombeb%C5%93uf_Male_Dorsal.jpg",
+      "credit": "Didier Descouens / Muséum de Toulouse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Nymphalis_antiopa_MHNT_CUT_2013_3_13_Tombeb%C5%93uf_Male_Dorsal.jpg",
+      "fileTitle": "File:Nymphalis antiopa MHNT CUT 2013 3 13 Tombebœuf Male Dorsal.jpg",
+      "caption": "Mourning Cloak (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/mourning-cloak/2.jpg",
+      "localPath": "/bugs/photos/mourning-cloak/2.jpg",
+      "width": 1000,
+      "height": 782,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nymphalis_antiopa,_Mourning_Cloak.jpg",
+      "credit": "pondhawk",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Nymphalis_antiopa,_Mourning_Cloak.jpg",
+      "fileTitle": "File:Nymphalis antiopa, Mourning Cloak.jpg",
+      "caption": "Mourning Cloak (reference photograph, resized for display)"
+    }
+  ],
   "goliath-birdwing": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/013605276_Ornithoptera_goliath_procus_dorsal_pupa.jpg/1280px-013605276_Ornithoptera_goliath_procus_dorsal_pupa.jpg",
