@@ -4367,6 +4367,34 @@
       "localPath": "/bugs/photos/madagascan-flatid-leaf-bug/2.jpg"
     }
   ],
+  "two-spot-ladybird": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/two-spot-ladybird/1.jpg",
+      "localPath": "/bugs/photos/two-spot-ladybird/1.jpg",
+      "width": 1000,
+      "height": 667,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Adalia_bipunctata_1475024.jpg",
+      "credit": "Whitney Cranshaw, Colorado State University",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Adalia_bipunctata_1475024.jpg",
+      "fileTitle": "File:Adalia bipunctata 1475024.jpg",
+      "caption": "Two-spot Ladybird (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/two-spot-ladybird/2.jpg",
+      "localPath": "/bugs/photos/two-spot-ladybird/2.jpg",
+      "width": 1000,
+      "height": 750,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Adalia_bipunctata_eating_an_aphid.jpg",
+      "credit": "Mara Bos",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Adalia_bipunctata_eating_an_aphid.jpg",
+      "fileTitle": "File:Adalia bipunctata eating an aphid.jpg",
+      "caption": "Two-spot Ladybird (reference photograph, resized for display)"
+    }
+  ],
   "golden-egg-bug": [
     {
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Phyllomorpha_laciniata_01_01.jpg/1280px-Phyllomorpha_laciniata_01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
