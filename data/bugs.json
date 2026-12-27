@@ -2489,6 +2489,25 @@
     ]
   },
   {
+    "slug": "peacock-butterfly",
+    "commonName": "Peacock Butterfly",
+    "latinName": "Aglais io",
+    "habitat": "Gardens, parks and woodland edges in Europe",
+    "sizeKind": "wingspan",
+    "sizeMm": 65,
+    "weirdFact": "When a bird gets close, this butterfly can flash four big eyespots to startle it.",
+    "whyItsCool": "It can spend the winter tucked inside a hollow tree or a garden shed.",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "rarity": "common",
+    "colorPalette": [
+      "#B94123",
+      "#3864AC",
+      "#412B28"
+    ],
+    "discoveredOn": "2026-12-30"
+  },
+  {
     "slug": "sorting-hat-spider",
     "commonName": "Sorting Hat Spider",
     "latinName": "Eriovixia gryffindori",
