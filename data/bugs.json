@@ -2451,6 +2451,25 @@
     ]
   },
   {
+    "slug": "striped-shieldbug",
+    "commonName": "Striped Shieldbug",
+    "latinName": "Graphosoma italicum",
+    "habitat": "Sunny meadows and roadsides in Europe",
+    "sizeKind": "body",
+    "sizeMm": 10,
+    "weirdFact": "Its back has bold stripes, but its red belly is covered in black spots.",
+    "whyItsCool": "Look for it sipping plant juices on the umbrella-shaped flower heads of wild carrots.",
+    "order": "Hemiptera",
+    "family": "Pentatomidae",
+    "rarity": "common",
+    "colorPalette": [
+      "#DF4625",
+      "#22212A",
+      "#F3814E"
+    ],
+    "discoveredOn": "2026-12-31"
+  },
+  {
     "slug": "thai-jewel-beetle",
     "commonName": "Thai Jewel Beetle",
     "latinName": "Sternocera aequisignata",

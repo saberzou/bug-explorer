@@ -775,6 +775,12 @@
       "bytes": 40332,
       "sha": "190568a81139953e898fb4cd893367c5d960b80757816216d270dac004b16260"
     },
+    "striped-shieldbug": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 61724,
+      "sha": "0054ce168ae3ed6c182f9cc2696d3f20ea3fe10daba68de37e4543dc8a26b070"
+    },
     "rainbow-scarab": {
       "w": 1024,
       "h": 1024,
