@@ -783,6 +783,34 @@
       "localPath": "/bugs/photos/broad-bodied-chaser/2.jpg"
     }
   ],
+  "rose-chafer": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/rose-chafer/1.jpg",
+      "localPath": "/bugs/photos/rose-chafer/1.jpg",
+      "width": 1000,
+      "height": 750,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Cetonia_aurata_Estonia.jpg",
+      "credit": "RobertRSMN",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cetonia_aurata_Estonia.jpg",
+      "fileTitle": "File:Cetonia aurata Estonia.jpg",
+      "caption": "Rose Chafer (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/rose-chafer/2.jpg",
+      "localPath": "/bugs/photos/rose-chafer/2.jpg",
+      "width": 1000,
+      "height": 690,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cetonia_aurata_01_05172009.jpg",
+      "credit": "Wilder Kaiser",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cetonia_aurata_01_05172009.jpg",
+      "fileTitle": "File:Cetonia aurata 01 05172009.jpg",
+      "caption": "Rose Chafer (reference photograph, resized for display)"
+    }
+  ],
   "european-mantis": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/A_Grasshopper_%28Mantis_Religiosa%29_2.jpg/1280px-A_Grasshopper_%28Mantis_Religiosa%29_2.jpg",

@@ -532,6 +532,25 @@
     ]
   },
   {
+    "slug": "rose-chafer",
+    "commonName": "Rose Chafer",
+    "latinName": "Cetonia aurata",
+    "habitat": "Sunny gardens, grasslands and woodland edges",
+    "sizeKind": "body",
+    "sizeMm": 18,
+    "weirdFact": "Before it visits roses, this beetle spends years underground as a grub eating decaying plant material.",
+    "whyItsCool": "Look for the little green triangle tucked between its shiny wing cases.",
+    "order": "Coleoptera",
+    "family": "Scarabaeidae",
+    "rarity": "common",
+    "colorPalette": [
+      "#237044",
+      "#9FA645",
+      "#203832"
+    ],
+    "discoveredOn": "2026-12-29"
+  },
+  {
     "slug": "goliath-beetle",
     "commonName": "Goliath Beetle",
     "latinName": "Goliathus regius",
