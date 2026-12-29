@@ -531,6 +531,34 @@
       "localPath": "/bugs/photos/stalk-eyed-fly/2.jpg"
     }
   ],
+  "holly-blue": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/holly-blue/1.jpg",
+      "localPath": "/bugs/photos/holly-blue/1.jpg",
+      "width": 1000,
+      "height": 667,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Holly_blue_%28Celastrina_argiolus%29_male_underside.jpg",
+      "credit": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Holly_blue_(Celastrina_argiolus)_male_underside.jpg",
+      "fileTitle": "File:Holly blue (Celastrina argiolus) male underside.jpg",
+      "caption": "Holly Blue (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/holly-blue/2.jpg",
+      "localPath": "/bugs/photos/holly-blue/2.jpg",
+      "width": 830,
+      "height": 1000,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Celastrina_argiolus_%28aka%29.jpg",
+      "credit": "André Karwath (Aka)",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Celastrina_argiolus_(aka).jpg",
+      "fileTitle": "File:Celastrina argiolus (aka).jpg",
+      "caption": "Holly Blue (reference photograph, resized for display)"
+    }
+  ],
   "peacock-spider": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Maratus_volans_152652557.jpg/1280px-Maratus_volans_152652557.jpg",
