@@ -2432,6 +2432,25 @@
     ]
   },
   {
+    "slug": "rosemary-beetle",
+    "commonName": "Rosemary Beetle",
+    "latinName": "Chrysolina americana",
+    "habitat": "Parks and gardens with rosemary, lavender or thyme",
+    "sizeKind": "body",
+    "sizeMm": 7,
+    "weirdFact": "It takes a break from feeding in the hottest part of summer and starts eating again in late summer.",
+    "whyItsCool": "Look closely at its striped wing cases and you can see rows of tiny dimples.",
+    "order": "Coleoptera",
+    "family": "Chrysomelidae",
+    "rarity": "common",
+    "colorPalette": [
+      "#246154",
+      "#813557",
+      "#BD7338"
+    ],
+    "discoveredOn": "2027-01-02"
+  },
+  {
     "slug": "rosalia-longicorn",
     "commonName": "Rosalia Longicorn",
     "latinName": "Rosalia alpina",

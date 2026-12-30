@@ -3583,6 +3583,34 @@
       "localPath": "/bugs/photos/mirror-spider/2.jpg"
     }
   ],
+  "rosemary-beetle": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/rosemary-beetle/1.jpg",
+      "localPath": "/bugs/photos/rosemary-beetle/1.jpg",
+      "width": 667,
+      "height": 1000,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rosemary_Beetle.jpg",
+      "credit": "Robin Sanders",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rosemary_Beetle.jpg",
+      "fileTitle": "File:Rosemary Beetle.jpg",
+      "caption": "Rosemary Beetle (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/rosemary-beetle/2.jpg",
+      "localPath": "/bugs/photos/rosemary-beetle/2.jpg",
+      "width": 1000,
+      "height": 805,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chrysolina_americana_-_Ben_Sale_-_2012_%287188846071%29.jpg",
+      "credit": "Ben Sale",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chrysolina_americana_-_Ben_Sale_-_2012_(7188846071).jpg",
+      "fileTitle": "File:Chrysolina americana - Ben Sale - 2012 (7188846071).jpg",
+      "caption": "Rosemary Beetle (reference photograph, resized for display)"
+    }
+  ],
   "rosalia-longicorn": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Alpenbock%2C_Rosalia_Alpina.jpg/1280px-Alpenbock%2C_Rosalia_Alpina.jpg",
