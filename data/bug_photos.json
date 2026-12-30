@@ -3695,6 +3695,34 @@
       "localPath": "/bugs/photos/green-tiger-beetle/2.jpg"
     }
   ],
+  "peacock-butterfly": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/peacock-butterfly/1.jpg",
+      "localPath": "/bugs/photos/peacock-butterfly/1.jpg",
+      "width": 1000,
+      "height": 666,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/10_Peacock_eye_%28Aglais_io%29.jpg",
+      "credit": "Helmmet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:10_Peacock_eye_(Aglais_io).jpg",
+      "fileTitle": "File:10 Peacock eye (Aglais io).jpg",
+      "caption": "Peacock Butterfly (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/peacock-butterfly/2.jpg",
+      "localPath": "/bugs/photos/peacock-butterfly/2.jpg",
+      "width": 750,
+      "height": 1000,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Peacock_butterfly_%28Aglais_io%29.jpg",
+      "credit": "Borobarrister",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io).jpg",
+      "fileTitle": "File:Peacock butterfly (Aglais io).jpg",
+      "caption": "Peacock Butterfly (reference photograph, resized for display)"
+    }
+  ],
   "sorting-hat-spider": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Eriovixia_gryffindori_102311270.jpg/1280px-Eriovixia_gryffindori_102311270.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
