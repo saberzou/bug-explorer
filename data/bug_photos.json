@@ -3639,6 +3639,34 @@
       "localPath": "/bugs/photos/elegant-grasshopper/2.jpg"
     }
   ],
+  "striped-shieldbug": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/striped-shieldbug/1.jpg",
+      "localPath": "/bugs/photos/striped-shieldbug/1.jpg",
+      "width": 1000,
+      "height": 1000,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Graphosoma_italicum_-Punaise_arlequin-20180624.jpg",
+      "credit": "Daniel Villafruela",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Graphosoma_italicum_-Punaise_arlequin-20180624.jpg",
+      "fileTitle": "File:Graphosoma italicum -Punaise arlequin-20180624.jpg",
+      "caption": "Striped Shieldbug (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/striped-shieldbug/2.jpg",
+      "localPath": "/bugs/photos/striped-shieldbug/2.jpg",
+      "width": 929,
+      "height": 1000,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Graphosoma_italicum_qtl1.jpg",
+      "credit": "Quartl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Graphosoma_italicum_qtl1.jpg",
+      "fileTitle": "File:Graphosoma italicum qtl1.jpg",
+      "caption": "Striped Shieldbug (reference photograph, resized for display)"
+    }
+  ],
   "thai-jewel-beetle": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Jewel_Beetle_%28Sternocera_aequisignata%29_%288226873357%29.jpg/1280px-Jewel_Beetle_%28Sternocera_aequisignata%29_%288226873357%29.jpg",
