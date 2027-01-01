@@ -363,6 +363,34 @@
       "localPath": "/bugs/photos/eastern-tiger-swallowtail/2.jpg"
     }
   ],
+  "red-tailed-bumblebee": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/red-tailed-bumblebee/1.jpg",
+      "localPath": "/bugs/photos/red-tailed-bumblebee/1.jpg",
+      "width": 1000,
+      "height": 690,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bombus_lapidarius_Red-tailed_bumblebee_01.jpg",
+      "credit": "Sinikka Halme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bombus_lapidarius_Red-tailed_bumblebee_01.jpg",
+      "fileTitle": "File:Bombus lapidarius Red-tailed bumblebee 01.jpg",
+      "caption": "Red-tailed Bumblebee (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/red-tailed-bumblebee/2.jpg",
+      "localPath": "/bugs/photos/red-tailed-bumblebee/2.jpg",
+      "width": 1000,
+      "height": 905,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Bombus_lapidarius_-.jpg",
+      "credit": "Sandy Rae",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bombus_lapidarius_-.jpg",
+      "fileTitle": "File:Bombus lapidarius -.jpg",
+      "caption": "Red-tailed Bumblebee (reference photograph, resized for display)"
+    }
+  ],
   "giant-prickly-stick-insect": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/2012-09-03_15-12-59-Extatosoma_tiaratum.jpg/1280px-2012-09-03_15-12-59-Extatosoma_tiaratum.jpg",

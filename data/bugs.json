@@ -247,6 +247,25 @@
     ]
   },
   {
+    "slug": "red-tailed-bumblebee",
+    "commonName": "Red-tailed Bumblebee",
+    "latinName": "Bombus lapidarius",
+    "habitat": "Gardens, parks and open countryside in Europe",
+    "sizeKind": "body",
+    "sizeMm": 22,
+    "weirdFact": "Queens and workers have black fur with a red tail. Males also wear yellow bands.",
+    "whyItsCool": "A queen can turn an abandoned burrow into a nursery for hundreds of workers.",
+    "order": "Hymenoptera",
+    "family": "Apidae",
+    "rarity": "common",
+    "colorPalette": [
+      "#242126",
+      "#DC492A",
+      "#A99985"
+    ],
+    "discoveredOn": "2027-01-04"
+  },
+  {
     "slug": "european-hornet",
     "commonName": "European Hornet",
     "latinName": "Vespa crabro",
