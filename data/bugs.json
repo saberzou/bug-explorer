@@ -361,6 +361,25 @@
     ]
   },
   {
+    "slug": "holly-blue",
+    "commonName": "Holly Blue",
+    "latinName": "Celastrina argiolus",
+    "habitat": "Gardens, parks and woodland edges in Europe",
+    "sizeKind": "wingspan",
+    "sizeMm": 30,
+    "weirdFact": "Spring caterpillars usually eat holly flower buds. The summer generation often switches to ivy.",
+    "whyItsCool": "Look up to spot this tiny blue butterfly. It often flies high around bushes and trees.",
+    "order": "Lepidoptera",
+    "family": "Lycaenidae",
+    "rarity": "common",
+    "colorPalette": [
+      "#AAD5F0",
+      "#496F9B",
+      "#272F42"
+    ],
+    "discoveredOn": "2027-01-01"
+  },
+  {
     "slug": "common-eastern-firefly",
     "commonName": "Common Eastern Firefly",
     "latinName": "Photinus pyralis",
