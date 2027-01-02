@@ -2261,6 +2261,25 @@
     ]
   },
   {
+    "slug": "cinnabar-moth",
+    "commonName": "Cinnabar Moth",
+    "latinName": "Tyria jacobaeae",
+    "habitat": "Open grassland and rough ground with ragwort in Britain",
+    "sizeKind": "wingspan",
+    "sizeMm": 38,
+    "weirdFact": "Its yellow-and-black caterpillars feed together on ragwort. Their stripes warn predators that they are poisonous.",
+    "whyItsCool": "Look for the red streak along each wing. It helps tell this moth apart from its spotted burnet cousins.",
+    "order": "Lepidoptera",
+    "family": "Erebidae",
+    "rarity": "common",
+    "colorPalette": [
+      "#262633",
+      "#E63536",
+      "#151620"
+    ],
+    "discoveredOn": "2027-01-05"
+  },
+  {
     "slug": "thistledown-velvet-ant",
     "commonName": "Thistledown Velvet Ant",
     "latinName": "Dasymutilla gloriosa",
