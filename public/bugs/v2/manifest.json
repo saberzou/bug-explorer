@@ -715,6 +715,12 @@
       "bytes": 51648,
       "sha": "291dac482d5132f75b271dc7fa86289acdb154aa5ffc3f17dd5fe2ade73d904e"
     },
+    "cinnabar-moth": {
+      "w": 1024,
+      "h": 1024,
+      "bytes": 76492,
+      "sha": "bce85be9618e320756f93c154a6d86da0cb7fd96b3493f654aff625889a44f60"
+    },
     "orchid-mantis": {
       "w": 1024,
       "h": 1024,
