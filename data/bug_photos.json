@@ -3583,6 +3583,34 @@
       "localPath": "/bugs/photos/hieroglyphic-moth/2.jpg"
     }
   ],
+  "orange-tip": [
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/orange-tip/1.jpg",
+      "localPath": "/bugs/photos/orange-tip/1.jpg",
+      "width": 1000,
+      "height": 652,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Anthocharis_cardamines_-_Turuncu_s%C3%BCsl%C3%BC_05.jpg",
+      "credit": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Anthocharis_cardamines_-_Turuncu_s%C3%BCsl%C3%BC_05.jpg",
+      "fileTitle": "File:Anthocharis cardamines - Turuncu süslü 05.jpg",
+      "caption": "Orange-tip (reference photograph, resized for display)"
+    },
+    {
+      "src": "https://bug-explorer.vercel.app/bugs/photos/orange-tip/2.jpg",
+      "localPath": "/bugs/photos/orange-tip/2.jpg",
+      "width": 1000,
+      "height": 667,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Anthocharis_cardamines_Weinsberg_20080424.jpg",
+      "credit": "Rosenzweig",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Anthocharis_cardamines_Weinsberg_20080424.jpg",
+      "fileTitle": "File:Anthocharis cardamines Weinsberg 20080424.jpg",
+      "caption": "Orange-tip (reference photograph, resized for display)"
+    }
+  ],
   "mirror-spider": [
     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Resting_position_of_Thwaitesia_sp._at_Chintamani_Kar_Bird_Sanctuary.jpg/1280px-Resting_position_of_Thwaitesia_sp._at_Chintamani_Kar_Bird_Sanctuary.jpg",

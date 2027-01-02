@@ -2432,6 +2432,25 @@
     ]
   },
   {
+    "slug": "orange-tip",
+    "commonName": "Orange-tip",
+    "latinName": "Anthocharis cardamines",
+    "habitat": "Flowering meadows, hedgerows and woodland edges in Europe",
+    "sizeKind": "wingspan",
+    "sizeMm": 45,
+    "weirdFact": "Only males have orange wingtips. Both sexes have green and white mottling under their hindwings.",
+    "whyItsCool": "When it folds its wings, the mottled pattern helps it blend in with plants.",
+    "order": "Lepidoptera",
+    "family": "Pieridae",
+    "rarity": "common",
+    "colorPalette": [
+      "#FA9121",
+      "#F7F5E9",
+      "#353840"
+    ],
+    "discoveredOn": "2027-01-03"
+  },
+  {
     "slug": "mirror-spider",
     "commonName": "Sequined Mirror Spider",
     "latinName": "Thwaitesia argentiolineata",
